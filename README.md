@@ -21,11 +21,12 @@ Los CSV de `base/` son la fuente de verdad: se leen en GitHub y Git muestra cada
 
 ```bash
 python scripts/unir_fuentes.py --bingers datos --tvtime-json datos-tvtime/tvtime-series-2026-07-08.json \
-    --tvtime-revisiones datos-tvtime/revisiones.csv --excluir datos-tvtime/excluir.csv --salida base
+    --tvtime-revisiones datos-tvtime/revisiones.csv --excluir datos-tvtime/excluir.csv \
+    --fechas correcciones/fechas.csv --salida base
 python scripts/construir_db.py base
 ```
 
-Reglas: Bingers es la base. Antes del 6 jul 2026 se usa la fecha de TV Time (Bingers las importó corridas unas horas). Las revisiones vienen de TV Time. Series en `datos-tvtime/excluir.csv` no entran.
+Reglas: Bingers es la base. Antes del 6 jul 2026 se usa la fecha de TV Time (Bingers las importó corridas unas horas). Las revisiones vienen de TV Time. Series en `datos-tvtime/excluir.csv` no entran. Fechas recuperadas a mano van en `correcciones/fechas.csv`.
 
 ## Fuentes originales
 
