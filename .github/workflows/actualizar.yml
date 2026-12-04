@@ -1,14 +1,18 @@
-name: Actualizar base y Trakt
+name: Actualizar base desde Trakt y Bingers
 
-# Se ejecuta al subir un export nuevo de Bingers a datos/ (o a mano desde la pestaña Actions).
+# Trakt es el registro diario (Stremio le avisa lo que ves): cada día se descarga y se suma a base/.
+# Bingers se sube a mano cada cierto tiempo (carpeta datos/): se cruza con lo que ya hay, sin duplicar.
+# Nada se sube a Trakt solo: eso es manual y opcional (ver "subir_a_trakt").
 on:
+  schedule:
+    - cron: "0 9 * * *"   # todos los días 09:00 UTC (06:00 en Chile)
   push:
     branches: [main]
     paths: ["datos/**", "correcciones/**", "datos-tvtime/excluir.csv", "datos-tvtime/revisiones.csv"]
   workflow_dispatch:
     inputs:
       subir_a_trakt:
-        description: "Subir a Trakt de verdad (si no, solo prueba)"
+        description: "OPCIONAL y manual: subir a Trakt lo de Bingers que Trakt no tiene (si no, solo se actualiza el repo)"
         type: boolean
         default: false
 
@@ -28,35 +32,47 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Regenerar base/
+      - name: Descargar historial de Trakt (solo lectura)
+        id: trakt
+        continue-on-error: true
+        env:
+          TRAKT_CLIENT_ID: ${{ secrets.TRAKT_CLIENT_ID }}
+          TRAKT_ACCESS_TOKEN: ${{ secrets.TRAKT_ACCESS_TOKEN }}
+        run: |
+          if [ -z "$TRAKT_ACCESS_TOKEN" ]; then echo "Faltan los secretos de Trakt: se omite este paso."; exit 0; fi
+          python scripts/traer_de_trakt.py datos-trakt/historial.csv
+
+      - name: Regenerar base/ (Bingers + TV Time + Trakt)
         run: |
           python scripts/unir_fuentes.py --bingers datos --tvtime-json datos-tvtime/tvtime-series-2026-07-08.json \
             --tvtime-revisiones datos-tvtime/revisiones.csv --excluir datos-tvtime/excluir.csv \
             --fechas correcciones/fechas.csv --salida base
+          if [ -f datos-trakt/historial.csv ]; then python scripts/unir_trakt.py base datos-trakt/historial.csv; fi
           python scripts/construir_db.py base
 
-      - name: Commit de base/
+      - name: Guardar cambios
         run: |
           git config user.name "github-actions"
           git config user.email "github-actions@users.noreply.github.com"
-          git add base
-          if git diff --cached --quiet; then echo "base/ sin cambios"; else
-            git commit -m "Regenerar base/ desde el export de Bingers"
+          git add base datos-trakt
+          if git diff --cached --quiet; then echo "Sin cambios"; else
+            git commit -m "Actualizar base/ (Trakt y Bingers)"
             git push
           fi
 
-      - name: Sincronizar Trakt
+      - name: Subir a Trakt (manual y opcional)
+        if: github.event_name == 'workflow_dispatch' && github.event.inputs.subir_a_trakt == 'true'
         env:
           TRAKT_CLIENT_ID: ${{ secrets.TRAKT_CLIENT_ID }}
           TRAKT_ACCESS_TOKEN: ${{ secrets.TRAKT_ACCESS_TOKEN }}
-          # La subida real solo ocurre si la variable TRAKT_SUBIR = "si" (Settings > Variables) o se pide a mano.
-          SUBIR: ${{ (github.event.inputs.subir_a_trakt == 'true' || vars.TRAKT_SUBIR == 'si') && '--subir' || '' }}
-        run: |
-          if [ -z "$TRAKT_ACCESS_TOKEN" ]; then echo "Falta el secreto TRAKT_ACCESS_TOKEN: se omite Trakt."; exit 0; fi
-          python scripts/bingers_a_trakt.py datos --vistas-base base/vistas.csv --reporte reporte_trakt.csv $SUBIR
+        run: python scripts/bingers_a_trakt.py datos --vistas-base base/vistas.csv --reporte reporte_trakt.csv --subir
 
       - uses: actions/upload-artifact@v4
-        if: always()
+        if: always() && hashFiles('reporte_trakt.csv') != ''
         with:
           name: reporte-trakt
           path: reporte_trakt.csv
+
+      - name: Avisar si Trakt falló
+        if: steps.trakt.outcome == 'failure'
+        run: echo "::error::No se pudo leer Trakt (token vencido o incorrecto). base/ se regeneró igual. Repite el login y actualiza el secreto TRAKT_ACCESS_TOKEN." && exit 1
