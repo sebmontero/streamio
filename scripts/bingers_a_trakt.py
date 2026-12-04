@@ -103,10 +103,13 @@ def auth_finish(code):
 
 
 def saved_token():
-    return load(STATE, {}).get("token")
+    # En GitHub Actions el token viene como secreto (TRAKT_ACCESS_TOKEN); en tu computador, del archivo de sesion.
+    return os.environ.get("TRAKT_ACCESS_TOKEN") or load(STATE, {}).get("token")
 
 
 def login_interactive():
+    if not sys.stdin.isatty():
+        raise SystemExit("Sin sesion de Trakt y sin terminal interactiva: define TRAKT_ACCESS_TOKEN.")
     verifier, url = pkce()
     print("\n1) Abre este enlace, inicia sesion y autoriza:\n\n   " + url)
     print("\n2) Pega aqui el codigo (o la URL completa):")
@@ -172,10 +175,26 @@ def ya_vistos(token):
     return out
 
 
-def plan_historial(folder, res, existentes, reporte):
+def filas_desde_base(path):
+    """Lee base/vistas.csv (un evento por vista, con revisiones) y lo agrupa como filas de watches.csv.
+    Evento sin fecha -> 'released'. Los eventos con fecha se suben tal cual."""
+    g = {}
+    for r in rows(os.path.dirname(path) or ".", os.path.basename(path)):
+        k = (r["tipo"], r["tmdb_id"], r.get("temporada", ""), r.get("episodio", ""))
+        d = g.setdefault(k, {"type": r["tipo"], "title": r["titulo"], "tmdb_id": r["tmdb_id"],
+                             "season_number": r.get("temporada", ""), "episode_number": r.get("episodio", ""),
+                             "_fechas": []})
+        d["_fechas"].append((r.get("visto_en") or "").strip())
+    for d in g.values():
+        con = sorted(f for f in d["_fechas"] if f)
+        d["_fechas"] = con + ["released"] * (len(d["_fechas"]) - len(con))
+    return list(g.values())
+
+
+def plan_historial(folder, res, existentes, reporte, vistas_base=None):
     movies, shows = [], {}
     cuenta = {"subir": 0, "ya_en_trakt": 0, "no_encontrado": 0, "sin_id": 0}
-    for r in rows(folder, "watches.csv"):
+    for r in (filas_desde_base(vistas_base) if vistas_base else rows(folder, "watches.csv")):
         i = tid(r)
         tipo = r.get("type")
         base = [tipo, r.get("title"), i, r.get("season_number"), r.get("episode_number")]
@@ -185,7 +204,7 @@ def plan_historial(folder, res, existentes, reporte):
         hit = res.get(kind, i) if res else {"trakt": None, "title": "", "year": ""}
         if res and not hit:
             cuenta["no_encontrado"] += 1; reporte.writerow(base + ["", "", "", "", "no_encontrado"]); continue
-        fs = fechas(r)
+        fs = r.get("_fechas") or fechas(r)
         if tipo == "movie":
             key = ("movie", hit["trakt"])
         else:
@@ -231,6 +250,7 @@ def main():
     ap.add_argument("--sin-red", action="store_true", help="prueba sin conectarse a Trakt (solo cuenta filas)")
     ap.add_argument("--solo", choices=["vistos", "ratings", "watchlist", "listas"])
     ap.add_argument("--reporte", default="reporte_trakt.csv")
+    ap.add_argument("--vistas-base", help="usar base/vistas.csv (con revisiones y fechas corregidas) en vez de datos/watches.csv")
     a = ap.parse_args()
     if a.auth_start:
         return auth_start()
@@ -259,7 +279,7 @@ def main():
                 w = csv.writer(f)
                 w.writerow(["tipo", "titulo_bingers", "tmdb", "temporada", "episodio",
                             "trakt_id", "titulo_trakt", "anio_trakt", "fechas_a_subir", "estado"])
-                movies, shows, cuenta = plan_historial(a.carpeta, res, existentes, w)
+                movies, shows, cuenta = plan_historial(a.carpeta, res, existentes, w, a.vistas_base)
             print("Historial:", ", ".join(f"{k}={v}" for k, v in cuenta.items()), f"(detalle en {a.reporte})")
             send("Peliculas vistas (registros)", token, "/sync/history", "movies", movies, subir)
             send("Series con episodios por subir", token, "/sync/history", "shows", shows, subir)
