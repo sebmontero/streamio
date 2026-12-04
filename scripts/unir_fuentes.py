@@ -3,7 +3,7 @@
 
 Uso:
   python scripts/unir_fuentes.py --bingers datos --tvtime-json datos-tvtime/tvtime-series-2026-07-08.json \
-      --tvtime-revisiones datos-tvtime/revisiones.csv --excluir datos-tvtime/excluir.csv --salida base
+      --tvtime-revisiones datos-tvtime/revisiones.csv --excluir datos-tvtime/excluir.csv --fechas correcciones/fechas.csv --salida base
 
 Reglas:
 - Bingers es la base: todo lo que tiene entra.
@@ -61,6 +61,7 @@ def main():
     ap.add_argument("--tvtime-json", required=True)
     ap.add_argument("--tvtime-revisiones", required=True)
     ap.add_argument("--excluir", default="")
+    ap.add_argument("--fechas", default="", help="CSV con fechas recuperadas a mano")
     ap.add_argument("--salida", required=True)
     a = ap.parse_args()
     os.makedirs(a.salida, exist_ok=True)
@@ -147,6 +148,14 @@ def main():
         vistas.append(dict(tipo="episode", tmdb_id=tmdb, titulo=nombre_serie.get(tmdb, nombre), temporada=t, episodio=e,
                            visto_en=f, precision=precision(f), fuente="tvtime", revision=1))
         stats["revision_tvtime"] += 1
+
+    if a.fechas:
+        fijas = {(r["tipo"], r["tmdb_id"], r["temporada"], r["episodio"]): iso(r["visto_en"]) for r in leer(a.fechas)}
+        for v in vistas:
+            k = (v["tipo"], str(v["tmdb_id"]), str(v["temporada"]), str(v["episodio"]))
+            if v["revision"] == 0 and not v["visto_en"] and fijas.get(k):
+                v["visto_en"], v["precision"], v["fuente"] = fijas[k], precision(fijas[k]), "correccion"
+                stats["fecha_recuperada_manual"] += 1
 
     vistas.sort(key=lambda v: (v["visto_en"] or "0", v["tipo"], v["tmdb_id"], str(v["temporada"]).zfill(3), str(v["episodio"]).zfill(4)))
 

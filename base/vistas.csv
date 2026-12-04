@@ -6,7 +6,6 @@ visto_en,tipo,tmdb_id,titulo,temporada,episodio,revision,precision,fuente
 ,episode,2361,A Cook's Tour,2,4,0,sin_fecha,bingers
 ,episode,4607,Perdidos,1,24,0,sin_fecha,bingers
 ,movie,13531,Empire Records,,,0,sin_fecha,bingers
-,movie,634649,Spider-Man: No Way Home,,,0,sin_fecha,bingers
 2003-02-21T21:30:00Z,episode,2361,A Cook's Tour,2,1,0,exacta,bingers
 2009-06-05T02:00:00Z,episode,18779,Royal Pains,1,1,0,exacta,bingers
 2009-06-12T02:00:00Z,episode,18779,Royal Pains,1,2,0,exacta,bingers
@@ -12135,6 +12134,7 @@ visto_en,tipo,tmdb_id,titulo,temporada,episodio,revision,precision,fuente
 2021-12-28T21:36:22Z,episode,8514,RuPaul's Drag Race,13,1,0,exacta,tvtime
 2021-12-29T20:31:30Z,episode,67482,RuPaul's Drag Race: All Stars,4,10,0,exacta,tvtime
 2021-12-29T20:31:43Z,episode,67482,RuPaul's Drag Race: All Stars,5,1,0,exacta,tvtime
+2021-12-29T20:36:00Z,movie,634649,Spider-Man: No Way Home,,,0,exacta,correccion
 2021-12-29T20:38:00Z,movie,646380,No mires arriba,,,0,exacta,bingers
 2022-01-05T15:23:00Z,movie,899082,"Harry Potter, 20º Aniversario: Regreso a Hogwarts",,,0,exacta,bingers
 2022-01-08T18:56:44Z,episode,102085,Jugando con Fuego,1,9,0,exacta,tvtime
