@@ -85,18 +85,22 @@ Las notas cambian con el tiempo: cada fila guarda `consultado_en`. Datos de TMDB
 
 ## Automatización (GitHub Actions)
 
-`.github/workflows/actualizar.yml` hace esto cada vez que subes archivos nuevos a `datos/` (o `correcciones/`):
+El repo se actualiza solo, en dos sentidos:
 
-1. Regenera `base/` (los dos comandos de arriba) y hace commit.
-2. Sincroniza Trakt con `base/vistas.csv`, subiendo solo lo que Trakt todavía no tiene. El reporte queda como artefacto de la ejecución (`reporte-trakt`).
+- **Trakt → repo (todos los días, 06:00 de Chile):** Trakt es el registro diario porque Stremio le avisa lo que ves. El flujo descarga tu historial (`datos-trakt/historial.csv`, solo lectura) y suma a `base/` lo visto desde el 4 dic 2026. No borra ni cambia nada anterior, y no duplica.
+- **Bingers → repo (cuando subes un export):** reemplaza los CSV de `datos/`, haz commit y el flujo cruza el export con lo que ya hay, sin duplicar. Lo que merece revisión queda en `base/conflictos.csv`:
+  - `solo_bingers_reciente`: Bingers lo tiene y Trakt no (candidato a subir a Trakt a mano).
+  - `trakt_antiguo_no_en_base`: Trakt tiene un visto anterior al corte que `base/` no tiene.
 
-**Por defecto Trakt va en modo prueba.** Para activar la subida real, crea la variable `TRAKT_SUBIR` con valor `si` (Settings → Secrets and variables → Actions → Variables). También puedes lanzarlo a mano desde la pestaña Actions marcando "Subir a Trakt de verdad".
+**Nada se sube a Trakt solo.** Si quieres pasar lo de Bingers a Trakt: pestaña Actions → "Actualizar base desde Trakt y Bingers" → Run workflow → marca "OPCIONAL y manual".
 
 Configuración, una sola vez (Settings → Secrets and variables → Actions → Secrets):
 
 | Secreto | Qué es |
 |---|---|
 | `TRAKT_CLIENT_ID` | Client ID de tu app de Trakt |
-| `TRAKT_ACCESS_TOKEN` | Token de tu sesión: haz el login en tu computador (`--auth-start` / `--auth-code`) y copia el valor `token` de `~/.bingers_trakt_state.json` |
+| `TRAKT_ACCESS_TOKEN` | Token de tu sesión: haz el login en tu computador (`bingers_a_trakt.py --auth-start` / `--auth-code`) y copia el valor `token` de `~/.bingers_trakt_state.json` |
 
-Si el token vence, el paso de Trakt falla y hay que repetir ese login y actualizar el secreto. Sin el secreto, el paso de Trakt se omite y `base/` se regenera igual.
+Sin los secretos, `base/` se regenera igual y solo se omite Trakt. Si el token vence, la ejecución sale en rojo con un aviso: repite el login y actualiza el secreto.
+
+Para cambiar la fecha de corte de Trakt: `python scripts/unir_trakt.py base datos-trakt/historial.csv --desde AAAA-MM-DD`.

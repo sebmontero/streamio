@@ -180,6 +180,8 @@ def filas_desde_base(path):
     Evento sin fecha -> 'released'. Los eventos con fecha se suben tal cual."""
     g = {}
     for r in rows(os.path.dirname(path) or ".", os.path.basename(path)):
+        if r.get("fuente") == "trakt":
+            continue  # ya vino de Trakt: no se vuelve a subir
         k = (r["tipo"], r["tmdb_id"], r.get("temporada", ""), r.get("episodio", ""))
         d = g.setdefault(k, {"type": r["tipo"], "title": r["titulo"], "tmdb_id": r["tmdb_id"],
                              "season_number": r.get("temporada", ""), "episode_number": r.get("episodio", ""),
