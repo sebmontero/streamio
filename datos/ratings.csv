@@ -1,0 +1,12 @@
+﻿type,title,tvdb_id,tmdb_id,season_number,episode_number,rating,favorite_character,emotions
+episode,Las Chicas Gilmore,76568,4586,1,1,5,,
+episode,Los Soprano,75299,1398,1,4,5,,
+episode,The Boys,355567,76479,5,7,1,,
+episode,The Boys,355567,76479,5,8,1,,
+movie,Forrest Gump,,13,,,5,,
+movie,El club de la lucha,,550,,,5,,
+movie,Las ventajas de ser un marginado,,84892,,,5,,
+movie,Érase una vez en… Hollywood,,466272,,,4,,
+movie,Diamantes en bruto,,473033,,,5,,
+movie,Joker,,475557,,,5,,
+movie,Parásitos,,496243,,,5,,

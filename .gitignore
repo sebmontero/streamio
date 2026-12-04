@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+.env
+.bingers_trakt_state.json
