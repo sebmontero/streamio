@@ -2,12 +2,13 @@
 """Completa base/titulos.csv con géneros, sinopsis y notas de varias fuentes -> base/metadatos.csv
 
 Claves (variables de entorno, nunca en el repo):
-  TMDB_API_KEY  (o TMDB_TOKEN = "API Read Access Token")   obligatoria
+  TMDB_API_KEY  obligatoria: sirve la "API Key" corta o el "API Read Access Token" largo
   OMDB_API_KEY  opcional: notas de IMDb, Rotten Tomatoes y Metacritic
   TRAKT_CLIENT_ID  opcional: nota de la comunidad de Trakt
 
 Uso:  python scripts/enriquecer.py base            (se puede interrumpir y repetir: guarda un caché)
       python scripts/enriquecer.py base --solo 20   (prueba con 20 títulos)
+      python scripts/enriquecer.py base --rehacer   (vuelve a consultar todo, p. ej. tras agregar claves OMDb/Trakt)
 Solo usa la biblioteca estándar de Python 3.8+.
 """
 import csv, json, os, sys, time, urllib.parse, urllib.request, urllib.error
@@ -43,10 +44,11 @@ def get(url, headers=None, espera=0.0):
 def tmdb(ruta, params=None):
     p = dict(params or {})
     h = {}
-    if os.environ.get("TMDB_TOKEN"):
-        h["Authorization"] = "Bearer " + os.environ["TMDB_TOKEN"]
-    else:
-        p["api_key"] = os.environ["TMDB_API_KEY"]
+    clave = (os.environ.get("TMDB_TOKEN") or os.environ.get("TMDB_API_KEY") or "").strip()
+    if clave.startswith("eyJ"):  # "API Read Access Token" (largo): va en la cabecera
+        h["Authorization"] = "Bearer " + clave
+    else:  # "API Key" (corta, 32 caracteres)
+        p["api_key"] = clave
     return get("https://api.themoviedb.org/3" + ruta + "?" + urllib.parse.urlencode(p), h, 0.03)
 
 
@@ -74,7 +76,7 @@ def de_tmdb(tipo, tid):
          "paises": "; ".join(d.get("origin_country") or [c["iso_3166_1"] for c in d.get("production_countries", [])]),
          "idioma_original": d.get("original_language", ""),
          "cadenas": "; ".join(n["name"] for n in d.get("networks", [])) if es else "",
-         "duracion_min": (d.get("episode_run_time") or [""])[0] if es else d.get("runtime", ""),
+         "duracion_min": duracion_serie(d) if es else d.get("runtime", ""),
          "estreno": d.get("first_air_date") if es else d.get("release_date"),
          "estado_produccion": d.get("status", ""),
          "temporadas": d.get("number_of_seasons", "") if es else "",
@@ -82,6 +84,25 @@ def de_tmdb(tipo, tid):
          "poster": ("https://image.tmdb.org/t/p/w342" + d["poster_path"]) if d.get("poster_path") else "",
          "tmdb_nota": num(d.get("vote_average")), "tmdb_votos": d.get("vote_count", "")}
     return r
+
+
+def duracion_serie(d):
+    """TMDB ya casi no llena episode_run_time: usar la duración del último episodio emitido."""
+    if d.get("episode_run_time"):
+        return d["episode_run_time"][0]
+    for k in ("last_episode_to_air", "next_episode_to_air"):
+        if (d.get(k) or {}).get("runtime"):
+            return d[k]["runtime"]
+    return ""
+
+
+def buscar_por_tvdb(tvdb_id):
+    """Si el ID de TMDB ya no existe, buscar la serie por su ID de TVDB."""
+    if not tvdb_id:
+        return None
+    d = tmdb(f"/find/{tvdb_id}", {"external_source": "tvdb_id"}) or {}
+    res = d.get("tv_results") or []
+    return res[0]["id"] if res else None
 
 
 def de_omdb(imdb):
@@ -120,7 +141,7 @@ def main():
         titulos = list(csv.DictReader(f))
     ruta = os.path.join(carpeta, "metadatos.csv")
     hechos = {}
-    if os.path.exists(ruta):
+    if os.path.exists(ruta) and "--rehacer" not in sys.argv:
         with open(ruta, encoding="utf-8", newline="") as f:
             hechos = {(r["tipo"], r["tmdb_id"]): r for r in csv.DictReader(f)}
     pendientes = [t for t in titulos if (t["tipo"], t["tmdb_id"]) not in hechos]
@@ -129,6 +150,12 @@ def main():
     print(f"{len(hechos)} ya consultados, {len(pendientes)} por consultar")
     for i, t in enumerate(pendientes, 1):
         r = de_tmdb(t["tipo"], t["tmdb_id"])
+        if r is None and t["tipo"] == "show":
+            nuevo = buscar_por_tvdb(t.get("tvdb_id"))
+            if nuevo:
+                r = de_tmdb("show", nuevo)
+                if r:
+                    r["tmdb_id"] = t["tmdb_id"]  # se mantiene el ID de la base para poder unir
         if r is None:
             print("  no encontrado en TMDB:", t["titulo"])
             r = {"tipo": t["tipo"], "tmdb_id": t["tmdb_id"]}
