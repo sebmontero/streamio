@@ -1,6 +1,33 @@
 # streamio
 
-Aquí junto mi historial (Bingers ahora, TV Time después) de series y películas (export de Bingers) y el script para pasarlo a Trakt.
+Mi historial de series y películas, propio y sin depender de ninguna app. Une Bingers (lo que uso hoy) con TV Time (lo que usé hasta julio 2026).
+
+## Base de datos propia (`base/`)
+
+Los CSV de `base/` son la fuente de verdad: se leen en GitHub y Git muestra cada cambio. `streamio.db` es la misma información en SQLite, para consultas (se abre con [DB Browser for SQLite](https://sqlitebrowser.org/)).
+
+| Archivo | Qué tiene |
+|---|---|
+| `base/vistas.csv` | Un evento por cada vez que viste un episodio o película, incluidas las revisiones. Columnas: `visto_en`, `tipo`, `tmdb_id`, `titulo`, `temporada`, `episodio`, `revision` (1 = repetida), `precision` (exacta / carga_masiva / sin_fecha), `fuente` (de dónde salió la fecha). |
+| `base/titulos.csv` | Series y películas con IDs TMDB/TVDB, título original, año, estado (watching, stopped, for_later, following), favorito y fechas. |
+| `base/calificaciones.csv` | Notas de Bingers (1 a 5). |
+| `base/listas.csv` | Listas personalizadas. |
+| `base/pendientes.csv` | Lo que no se pudo identificar con TMDB. |
+| `base/streamio.db` | SQLite con las tablas anteriores y las vistas `episodios_vistos`, `peliculas_vistas` y `resumen_series`. |
+
+`carga_masiva` = episodios marcados en bloque el 7-8 abr 2019 al empezar con TV Time: se sabe que se vieron, no cuándo.
+
+### Regenerar después de un export nuevo de Bingers
+
+```bash
+python scripts/unir_fuentes.py --bingers datos --tvtime-json datos-tvtime/tvtime-series-2026-07-08.json \
+    --tvtime-revisiones datos-tvtime/revisiones.csv --excluir datos-tvtime/excluir.csv --salida base
+python scripts/construir_db.py base
+```
+
+Reglas: Bingers es la base. Antes del 6 jul 2026 se usa la fecha de TV Time (Bingers las importó corridas unas horas). Las revisiones vienen de TV Time. Series en `datos-tvtime/excluir.csv` no entran.
+
+## Fuentes originales
 
 ## Archivos
 
@@ -10,13 +37,16 @@ Aquí junto mi historial (Bingers ahora, TV Time después) de series y película
 | `datos/library.csv` | Biblioteca de series y películas con su estado (viendo, terminada, para después, etc.). |
 | `datos/ratings.csv` | Calificaciones (escala 1 a 5 de Bingers). |
 | `datos/lists.csv` | Listas personalizadas. |
+| `datos-tvtime/` | Export de TV Time (8 jul 2026): series, películas y revisiones (sin datos personales del GDPR). |
+| `scripts/unir_fuentes.py`, `scripts/construir_db.py` | Generan `base/` desde las fuentes. Solo Python estándar. |
 | `scripts/bingers_a_trakt.py` | Sube vistos, ratings, watchlist y listas a Trakt usando los IDs de TMDB. Solo usa Python 3.8+ estándar. |
 
 ## Cómo actualizar
 
 1. Exporta de nuevo desde Bingers.
 2. Reemplaza los CSV dentro de `datos/` (mismos nombres).
-3. Haz commit con la fecha, por ejemplo: `git commit -am "Historial al 2026-12-04"` y `git push`.
+3. Regenera `base/` con los dos comandos de arriba.
+4. Haz commit con la fecha, por ejemplo: `git commit -am "Historial al 2026-12-04"` y `git push`.
 
 El historial de Git queda como registro de cada export.
 
