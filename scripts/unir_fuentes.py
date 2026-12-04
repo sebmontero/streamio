@@ -3,7 +3,7 @@
 
 Uso:
   python scripts/unir_fuentes.py --bingers datos --tvtime-json datos-tvtime/tvtime-series-2026-07-08.json \
-      --tvtime-revisiones datos-tvtime/revisiones.csv --excluir datos-tvtime/excluir.csv --fechas correcciones/fechas.csv --salida base
+      --tvtime-revisiones datos-tvtime/revisiones.csv --excluir datos-tvtime/excluir.csv --fechas correcciones/fechas.csv --quitar-fecha correcciones/quitar_fecha.csv --salida base
 
 Reglas:
 - Bingers es la base: todo lo que tiene entra.
@@ -62,6 +62,7 @@ def main():
     ap.add_argument("--tvtime-revisiones", required=True)
     ap.add_argument("--excluir", default="")
     ap.add_argument("--fechas", default="", help="CSV con fechas recuperadas a mano")
+    ap.add_argument("--quitar-fecha", default="", help="CSV con vistas cuya fecha es falsa (marcadas en bloque): quedan sin fecha")
     ap.add_argument("--salida", required=True)
     a = ap.parse_args()
     os.makedirs(a.salida, exist_ok=True)
@@ -156,6 +157,14 @@ def main():
             if v["revision"] == 0 and not v["visto_en"] and fijas.get(k):
                 v["visto_en"], v["precision"], v["fuente"] = fijas[k], precision(fijas[k]), "correccion"
                 stats["fecha_recuperada_manual"] += 1
+
+    if a.quitar_fecha:
+        reglas = [(r["tipo"], r["tmdb_id"], r["fecha"]) for r in leer(a.quitar_fecha)]
+        for v in vistas:
+            if any(v["tipo"] == t and str(v["tmdb_id"]) == i and (v["visto_en"] or "").startswith(f) and v["visto_en"]
+                   for t, i, f in reglas):
+                v["visto_en"], v["precision"], v["fuente"] = "", "sin_fecha", "correccion"
+                stats["fecha_quitada_manual"] += 1
 
     vistas.sort(key=lambda v: (v["visto_en"] or "0", v["tipo"], v["tmdb_id"], str(v["temporada"]).zfill(3), str(v["episodio"]).zfill(4)))
 
