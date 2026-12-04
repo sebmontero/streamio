@@ -77,7 +77,8 @@ export OMDB_API_KEY="..."       # opcional
 export TRAKT_CLIENT_ID="..."    # opcional
 python scripts/enriquecer.py base --solo 20   # prueba
 python scripts/enriquecer.py base             # completo (se puede interrumpir y repetir)
-python scripts/enriquecer.py base --rehacer   # volver a consultar todo (p. ej. tras agregar las claves de OMDb o Trakt)
+python scripts/enriquecer.py base --rehacer   # volver a consultar todo
+python scripts/enriquecer.py base --notas     # solo agregar notas de OMDb/Trakt (reanudable; si OMDb agota sus 1.000 consultas diarias, repetir al día siguiente)
 python scripts/construir_db.py base
 ```
 Las notas cambian con el tiempo: cada fila guarda `consultado_en`. Datos de TMDB: este producto usa la API de TMDB pero no está avalado ni certificado por TMDB.
