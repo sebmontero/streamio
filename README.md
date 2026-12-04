@@ -64,3 +64,20 @@ python scripts/bingers_a_trakt.py datos --subir          # carga real
 ```
 
 Por defecto es una prueba; solo sube si agregas `--subir`. El token de sesión se guarda en `~/.bingers_trakt_state.json`, fuera del repo. Trakt no se puede alcanzar desde la nube, así que corre en tu computador.
+
+## Enriquecer con géneros, sinopsis y notas (`scripts/enriquecer.py`)
+
+Completa cada título con datos de TMDB (géneros, sinopsis, países, cadena, duración, estreno, póster, nota) y, si hay claves, notas de IMDb, Rotten Tomatoes, Metacritic (OMDb) y Trakt. Escribe `base/metadatos.csv`; `construir_db.py` lo agrega a la SQLite como tabla `metadatos` y vista `catalogo`.
+
+Las claves van como variables de entorno en tu computador, nunca en el repo:
+
+```bash
+export TMDB_API_KEY="..."       # obligatoria (PowerShell: $env:TMDB_API_KEY="...")
+export OMDB_API_KEY="..."       # opcional
+export TRAKT_CLIENT_ID="..."    # opcional
+python scripts/enriquecer.py base --solo 20   # prueba
+python scripts/enriquecer.py base             # completo (se puede interrumpir y repetir)
+python scripts/enriquecer.py base --rehacer   # volver a consultar todo (p. ej. tras agregar las claves de OMDb o Trakt)
+python scripts/construir_db.py base
+```
+Las notas cambian con el tiempo: cada fila guarda `consultado_en`. Datos de TMDB: este producto usa la API de TMDB pero no está avalado ni certificado por TMDB.
