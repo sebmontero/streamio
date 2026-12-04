@@ -22,7 +22,7 @@ Los CSV de `base/` son la fuente de verdad: se leen en GitHub y Git muestra cada
 ```bash
 python scripts/unir_fuentes.py --bingers datos --tvtime-json datos-tvtime/tvtime-series-2026-07-08.json \
     --tvtime-revisiones datos-tvtime/revisiones.csv --excluir datos-tvtime/excluir.csv \
-    --fechas correcciones/fechas.csv --salida base
+    --fechas correcciones/fechas.csv --quitar-fecha correcciones/quitar_fecha.csv --salida base
 python scripts/construir_db.py base
 ```
 
