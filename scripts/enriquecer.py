@@ -1,0 +1,156 @@
+#!/usr/bin/env python3
+"""Completa base/titulos.csv con géneros, sinopsis y notas de varias fuentes -> base/metadatos.csv
+
+Claves (variables de entorno, nunca en el repo):
+  TMDB_API_KEY  (o TMDB_TOKEN = "API Read Access Token")   obligatoria
+  OMDB_API_KEY  opcional: notas de IMDb, Rotten Tomatoes y Metacritic
+  TRAKT_CLIENT_ID  opcional: nota de la comunidad de Trakt
+
+Uso:  python scripts/enriquecer.py base            (se puede interrumpir y repetir: guarda un caché)
+      python scripts/enriquecer.py base --solo 20   (prueba con 20 títulos)
+Solo usa la biblioteca estándar de Python 3.8+.
+"""
+import csv, json, os, sys, time, urllib.parse, urllib.request, urllib.error
+from datetime import date
+
+CAMPOS = ["tipo", "tmdb_id", "imdb_id", "generos", "sinopsis", "paises", "idioma_original", "cadenas",
+          "duracion_min", "estreno", "estado_produccion", "temporadas", "episodios_totales", "poster",
+          "tmdb_nota", "tmdb_votos", "imdb_nota", "imdb_votos", "rotten_tomatoes", "metacritic",
+          "trakt_nota", "trakt_votos", "consultado_en"]
+
+
+def get(url, headers=None, espera=0.0):
+    for intento in range(4):
+        try:
+            req = urllib.request.Request(url, headers=dict({"User-Agent": "streamio-personal"}, **(headers or {})))
+            with urllib.request.urlopen(req, timeout=30) as r:
+                time.sleep(espera)
+                return json.loads(r.read().decode("utf-8"))
+        except urllib.error.HTTPError as e:
+            if e.code == 404:
+                return None
+            if e.code == 429:
+                time.sleep(2 + intento * 3)
+                continue
+            if e.code in (401, 403):
+                sys.exit(f"Error {e.code} en {url.split('?')[0]}: revisa la clave.")
+            time.sleep(1 + intento)
+        except (urllib.error.URLError, TimeoutError):
+            time.sleep(1 + intento * 2)
+    return None
+
+
+def tmdb(ruta, params=None):
+    p = dict(params or {})
+    h = {}
+    if os.environ.get("TMDB_TOKEN"):
+        h["Authorization"] = "Bearer " + os.environ["TMDB_TOKEN"]
+    else:
+        p["api_key"] = os.environ["TMDB_API_KEY"]
+    return get("https://api.themoviedb.org/3" + ruta + "?" + urllib.parse.urlencode(p), h, 0.03)
+
+
+def num(x):
+    try:
+        return round(float(str(x).replace(",", "")), 2)
+    except (TypeError, ValueError):
+        return ""
+
+
+def de_tmdb(tipo, tid):
+    es = tipo == "show"
+    base = ("/tv/" if es else "/movie/") + str(tid)
+    d = tmdb(base, {"language": "es-ES", "append_to_response": "external_ids"})
+    if not d:
+        return None
+    sinopsis = d.get("overview") or ""
+    if not sinopsis:  # sin sinopsis en español: usar la de inglés
+        en = tmdb(base, {"language": "en-US"}) or {}
+        sinopsis = en.get("overview") or ""
+    r = {"tipo": tipo, "tmdb_id": tid,
+         "imdb_id": (d.get("external_ids") or {}).get("imdb_id") or d.get("imdb_id") or "",
+         "generos": "; ".join(g["name"] for g in d.get("genres", [])),
+         "sinopsis": " ".join(sinopsis.split()),
+         "paises": "; ".join(d.get("origin_country") or [c["iso_3166_1"] for c in d.get("production_countries", [])]),
+         "idioma_original": d.get("original_language", ""),
+         "cadenas": "; ".join(n["name"] for n in d.get("networks", [])) if es else "",
+         "duracion_min": (d.get("episode_run_time") or [""])[0] if es else d.get("runtime", ""),
+         "estreno": d.get("first_air_date") if es else d.get("release_date"),
+         "estado_produccion": d.get("status", ""),
+         "temporadas": d.get("number_of_seasons", "") if es else "",
+         "episodios_totales": d.get("number_of_episodes", "") if es else "",
+         "poster": ("https://image.tmdb.org/t/p/w342" + d["poster_path"]) if d.get("poster_path") else "",
+         "tmdb_nota": num(d.get("vote_average")), "tmdb_votos": d.get("vote_count", "")}
+    return r
+
+
+def de_omdb(imdb):
+    k = os.environ.get("OMDB_API_KEY")
+    if not (k and imdb):
+        return {}
+    d = get("https://www.omdbapi.com/?" + urllib.parse.urlencode({"i": imdb, "apikey": k}), None, 0.05)
+    if not d or d.get("Response") == "False":
+        return {}
+    out = {"imdb_nota": num(d.get("imdbRating")) if d.get("imdbRating") != "N/A" else "",
+           "imdb_votos": (d.get("imdbVotes") or "").replace(",", "").replace("N/A", "")}
+    for r in d.get("Ratings", []):
+        if r["Source"] == "Rotten Tomatoes":
+            out["rotten_tomatoes"] = r["Value"].rstrip("%")
+        elif r["Source"] == "Metacritic":
+            out["metacritic"] = r["Value"].split("/")[0]
+    return out
+
+
+def de_trakt(tipo, imdb):
+    k = os.environ.get("TRAKT_CLIENT_ID")
+    if not (k and imdb):
+        return {}
+    d = get(f"https://api.trakt.tv/{'shows' if tipo == 'show' else 'movies'}/{imdb}/ratings",
+            {"trakt-api-version": "2", "trakt-api-key": k}, 0.3)
+    return {"trakt_nota": num(d.get("rating")), "trakt_votos": d.get("votes", "")} if d else {}
+
+
+def main():
+    args = [a for a in sys.argv[1:] if not a.startswith("--")]
+    carpeta = args[0] if args else "base"
+    solo = int(sys.argv[sys.argv.index("--solo") + 1]) if "--solo" in sys.argv else None
+    if not (os.environ.get("TMDB_API_KEY") or os.environ.get("TMDB_TOKEN")):
+        sys.exit("Falta TMDB_API_KEY (o TMDB_TOKEN) en las variables de entorno.")
+    with open(os.path.join(carpeta, "titulos.csv"), encoding="utf-8", newline="") as f:
+        titulos = list(csv.DictReader(f))
+    ruta = os.path.join(carpeta, "metadatos.csv")
+    hechos = {}
+    if os.path.exists(ruta):
+        with open(ruta, encoding="utf-8", newline="") as f:
+            hechos = {(r["tipo"], r["tmdb_id"]): r for r in csv.DictReader(f)}
+    pendientes = [t for t in titulos if (t["tipo"], t["tmdb_id"]) not in hechos]
+    if solo:
+        pendientes = pendientes[:solo]
+    print(f"{len(hechos)} ya consultados, {len(pendientes)} por consultar")
+    for i, t in enumerate(pendientes, 1):
+        r = de_tmdb(t["tipo"], t["tmdb_id"])
+        if r is None:
+            print("  no encontrado en TMDB:", t["titulo"])
+            r = {"tipo": t["tipo"], "tmdb_id": t["tmdb_id"]}
+        else:
+            r.update(de_omdb(r["imdb_id"]))
+            r.update(de_trakt(t["tipo"], r["imdb_id"]))
+        r["consultado_en"] = date.today().isoformat()
+        hechos[(t["tipo"], str(t["tmdb_id"]))] = {c: r.get(c, "") for c in CAMPOS}
+        if i % 25 == 0 or i == len(pendientes):
+            print(f"  {i}/{len(pendientes)}")
+            guardar(ruta, hechos)
+    guardar(ruta, hechos)
+    print("Listo:", ruta)
+
+
+def guardar(ruta, hechos):
+    filas = sorted(hechos.values(), key=lambda r: (r["tipo"], int(r["tmdb_id"])))
+    with open(ruta, "w", encoding="utf-8", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=CAMPOS, lineterminator="\n")
+        w.writeheader()
+        w.writerows(filas)
+
+
+if __name__ == "__main__":
+    main()

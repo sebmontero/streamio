@@ -41,6 +41,17 @@ def main():
             cols = list(filas[0].keys())
             con.executemany(f"INSERT INTO {tabla}({','.join(cols)}) VALUES({','.join('?' * len(cols))})",
                             [[r[c] if r[c] != "" else None for c in cols] for r in filas])
+    meta = os.path.join(d, "metadatos.csv")
+    if os.path.exists(meta):
+        with open(meta, encoding="utf-8", newline="") as f:
+            filas = list(csv.DictReader(f))
+        cols = list(filas[0].keys())
+        con.execute(f"CREATE TABLE metadatos({','.join(cols)})")
+        con.executemany(f"INSERT INTO metadatos VALUES({','.join('?' * len(cols))})",
+                        [[r[c] if r[c] != "" else None for c in cols] for r in filas])
+        con.execute("CREATE VIEW catalogo AS SELECT t.tipo, t.titulo, t.anio, t.estado, t.favorito, m.generos, m.sinopsis, "
+                    "m.paises, m.cadenas, m.tmdb_nota, m.imdb_nota, m.rotten_tomatoes, m.metacritic, m.trakt_nota "
+                    "FROM titulos t LEFT JOIN metadatos m ON m.tipo=t.tipo AND m.tmdb_id=t.tmdb_id")
     con.commit()
     for q in ("SELECT COUNT(*) FROM episodios_vistos", "SELECT COUNT(*) FROM peliculas_vistas",
               "SELECT COUNT(*) FROM vistas WHERE revision=1"):
