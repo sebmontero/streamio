@@ -1,0 +1,4426 @@
+[
+  {
+    "id": {
+      "tvdb": 339,
+      "imdb": "tt0096283"
+    },
+    "uuid": "fe58d6ce-6230-4486-8986-811ce0fe4c9e",
+    "created_at": "2025-10-15T02:32:43Z",
+    "title": "My Neighbor Totoro",
+    "year": 2009,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 153,
+      "imdb": "tt0330373"
+    },
+    "uuid": "fba77bbb-092b-4d99-a68a-af6a70f284e8",
+    "created_at": "2019-09-19T18:12:37Z",
+    "title": "Harry Potter and the Goblet of Fire",
+    "year": 2005,
+    "watched_at": "2019-09-19T18:12:38Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 1489,
+      "imdb": "tt0758758"
+    },
+    "uuid": "f92242b5-aca8-447a-95e5-c0d743ed96ac",
+    "created_at": "2019-09-19T18:21:02Z",
+    "title": "Into the Wild",
+    "year": 2008,
+    "watched_at": "2019-09-19T18:21:02Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 542,
+      "imdb": "tt1951264"
+    },
+    "uuid": "f8bdc653-9ab8-4fa5-a02c-5623f5166485",
+    "created_at": "2019-09-19T18:17:33Z",
+    "title": "The Hunger Games: Catching Fire",
+    "year": 2013,
+    "watched_at": "2019-09-19T18:17:34Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 62,
+      "imdb": "tt3501632"
+    },
+    "uuid": "f812aad9-24b9-42cf-8f31-2e5bd2f7a0f9",
+    "created_at": "2019-09-19T18:08:37Z",
+    "title": "Thor: Ragnarok",
+    "year": 2017,
+    "watched_at": "2019-09-19T18:08:37Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 867,
+      "imdb": "tt0107290"
+    },
+    "uuid": "f7361386-0283-449e-bb93-f28b7c4e8bd0",
+    "created_at": "2019-09-19T18:21:48Z",
+    "title": "Jurassic Park",
+    "year": 1993,
+    "watched_at": "2019-09-19T18:21:48Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 318,
+      "imdb": "tt0114709"
+    },
+    "uuid": "f6987486-5380-4f63-b80c-cd7a35b616eb",
+    "created_at": "2025-10-15T02:09:29Z",
+    "title": "Toy Story",
+    "year": 1996,
+    "watched_at": "2025-10-15T02:09:30Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 294,
+      "imdb": "tt0109830"
+    },
+    "uuid": "f45eae51-04e4-4f68-89d7-29a9b8f89910",
+    "created_at": "2019-09-19T18:07:32Z",
+    "title": "Forrest Gump",
+    "year": 1994,
+    "watched_at": "2019-09-19T18:07:33Z",
+    "is_watched": true,
+    "is_favorite": true,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 1787,
+      "imdb": "tt2293640"
+    },
+    "uuid": "f4553752-87ac-41ce-b929-9d1bb0741af7",
+    "created_at": "2025-10-15T02:12:00Z",
+    "title": "Minions",
+    "year": 2015,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 1889,
+      "imdb": "tt0125439"
+    },
+    "uuid": "f2e30b1d-6110-4198-b1e8-5b966f43ead1",
+    "created_at": "2025-10-15T02:17:27Z",
+    "title": "Notting Hill",
+    "year": 1999,
+    "watched_at": "2025-10-15T02:17:28Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 635,
+      "imdb": "tt9495224"
+    },
+    "uuid": "f10ef4a2-73e0-49e9-9df7-9332a2985a79",
+    "created_at": "2019-09-19T18:15:25Z",
+    "title": "Black Mirror: Bandersnatch",
+    "year": 2018,
+    "watched_at": "2019-09-19T18:15:26Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 838,
+      "imdb": "tt0162222"
+    },
+    "uuid": "f0ad583e-a68c-43c9-8951-82b1615834eb",
+    "created_at": "2025-10-15T02:17:32Z",
+    "title": "Cast Away",
+    "year": 2001,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 1503,
+      "imdb": "tt0289879"
+    },
+    "uuid": "f052a7ad-a3ac-4e81-b14b-ed4ed6ba6fbc",
+    "created_at": "2025-10-15T02:43:37Z",
+    "title": "The Butterfly Effect",
+    "year": 2004,
+    "watched_at": "2025-10-15T02:43:37Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 32,
+      "imdb": "tt6966692"
+    },
+    "uuid": "f03d68f8-4c03-4c39-b952-ef4ac67e7371",
+    "created_at": "2019-09-19T18:14:06Z",
+    "title": "Green Book",
+    "year": 2019,
+    "watched_at": "2019-09-19T18:14:07Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 201,
+      "imdb": "tt0926084"
+    },
+    "uuid": "f00f5dda-cebe-496e-b43b-3dbcb2953dee",
+    "created_at": "2019-09-19T18:21:30Z",
+    "title": "Harry Potter and the Deathly Hallows: Part 1",
+    "year": 2010,
+    "watched_at": "2019-09-19T18:21:30Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 1414,
+      "imdb": "tt0360717"
+    },
+    "uuid": "efa4d4c8-1e88-4ceb-8974-1c1fda90dfac",
+    "created_at": "2025-10-15T02:41:59Z",
+    "title": "King Kong",
+    "year": 2005,
+    "watched_at": "2025-10-15T02:42:00Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 112269,
+      "imdb": "tt0099785"
+    },
+    "uuid": "eeca34eb-a4c3-4e35-be6e-6c31f875ce56",
+    "created_at": "2019-09-19T18:20:29Z",
+    "title": "Home Alone",
+    "year": 1990,
+    "watched_at": "2019-09-19T18:20:30Z",
+    "is_watched": true,
+    "is_favorite": true,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 1011,
+      "imdb": "tt0240772"
+    },
+    "uuid": "edfbff9f-4b84-4817-a6d5-a7df845a122d",
+    "created_at": "2025-10-15T02:39:45Z",
+    "title": "Ocean's Eleven",
+    "year": 2002,
+    "watched_at": "2025-10-15T02:39:45Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 305,
+      "imdb": "tt0119116"
+    },
+    "uuid": "ede7cc54-93e1-4be8-b5a6-9c1a44e48865",
+    "created_at": "2019-09-19T18:17:40Z",
+    "title": "The Fifth Element",
+    "year": 1997,
+    "watched_at": "2019-09-19T18:17:41Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 73,
+      "imdb": "tt1677720"
+    },
+    "uuid": "eb6617d4-88ef-4b25-8c6e-67aa338fb2b5",
+    "created_at": "2019-09-19T18:12:27Z",
+    "title": "Ready Player One",
+    "year": 2018,
+    "watched_at": "2019-09-19T18:12:27Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 1257,
+      "imdb": "tt1119646"
+    },
+    "uuid": "eb0a741b-f1ea-4c49-96ff-2298f9ec9fb7",
+    "created_at": "2025-10-15T02:13:58Z",
+    "title": "The Hangover",
+    "year": 2009,
+    "watched_at": "2025-10-15T02:13:58Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 4137,
+      "imdb": "tt6320628"
+    },
+    "uuid": "ea2c6fa3-053f-4cc3-b34c-9bcf519b695f",
+    "created_at": "2019-09-19T18:07:59Z",
+    "title": "Spider-Man: Far From Home",
+    "year": 2019,
+    "watched_at": "2019-09-19T18:07:59Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 329,
+      "imdb": "tt0435761"
+    },
+    "uuid": "ea25eff1-d708-4db4-a5d9-3f75985b887c",
+    "created_at": "2025-10-15T02:15:29Z",
+    "title": "Toy Story 3",
+    "year": 2010,
+    "watched_at": "2025-10-15T02:15:30Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 20879,
+      "imdb": "tt1747960"
+    },
+    "uuid": "e9c951c8-1f84-45c5-9fb9-2e50c0b58bee",
+    "created_at": "2021-06-06T18:28:38Z",
+    "title": "Bo Burnham: Words, Words, Words",
+    "year": 2010,
+    "watched_at": "2021-07-23T04:50:10Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 163,
+      "imdb": "tt0478970"
+    },
+    "uuid": "e9c52bae-c6e7-44ff-8041-0710df97fec3",
+    "created_at": "2025-10-15T02:10:18Z",
+    "title": "Ant-Man",
+    "year": 2015,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 6,
+      "imdb": "tt1517451"
+    },
+    "uuid": "e86d93fb-1e52-42f9-a6b7-0fafecb9e50a",
+    "created_at": "2025-10-15T02:16:17Z",
+    "title": "A Star Is Born",
+    "year": 2018,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 364066,
+      "imdb": "tt35628886"
+    },
+    "uuid": "e72102a7-79b3-4496-bdff-f22219783e43",
+    "created_at": "2025-03-16T02:50:19Z",
+    "title": "Chaos: The Manson Murders",
+    "year": 2025,
+    "watched_at": "2025-03-21T23:21:50Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 1731,
+      "imdb": "tt0409459"
+    },
+    "uuid": "e5c6f7fc-d9c3-4545-a781-8b1a2e33b34a",
+    "created_at": "2025-10-15T02:44:16Z",
+    "title": "Watchmen",
+    "year": 2009,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 1396,
+      "imdb": "tt1951261"
+    },
+    "uuid": "e42677c5-c4de-4ef4-97e6-1a3130b93551",
+    "created_at": "2025-10-15T02:36:46Z",
+    "title": "The Hangover Part III",
+    "year": 2013,
+    "watched_at": "2025-10-15T02:36:46Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 190,
+      "imdb": "tt0111161"
+    },
+    "uuid": "e068cebc-e885-4330-a6e1-e3325b09d35a",
+    "created_at": "2019-09-19T18:09:06Z",
+    "title": "The Shawshank Redemption",
+    "year": 1994,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 325,
+      "imdb": "tt0126029"
+    },
+    "uuid": "e0067488-637e-44fe-8192-1969e9773dd3",
+    "created_at": "2019-09-19T18:15:28Z",
+    "title": "Shrek",
+    "year": 2001,
+    "watched_at": "2019-09-19T18:15:30Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 154,
+      "imdb": "tt0304141"
+    },
+    "uuid": "dfe92d1c-0125-4f6d-a9d3-35443b5a9aac",
+    "created_at": "2019-08-21T19:49:33Z",
+    "title": "Harry Potter and the Prisoner of Azkaban",
+    "year": 2004,
+    "watched_at": "2019-08-21T19:49:33Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 525,
+      "imdb": "tt0936501"
+    },
+    "uuid": "dfb1e530-5856-44ed-824a-db46b8a20889",
+    "created_at": "2025-10-15T02:42:12Z",
+    "title": "Taken",
+    "year": 2008,
+    "watched_at": "2025-10-15T02:42:14Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 187,
+      "imdb": "tt1228705"
+    },
+    "uuid": "df9d8522-d060-4277-b7c2-addceadf8fe3",
+    "created_at": "2025-10-15T02:09:24Z",
+    "title": "Iron Man 2",
+    "year": 2010,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 1088,
+      "imdb": "tt1343092"
+    },
+    "uuid": "df5f6593-7e8b-48bb-9d44-9b0f36ec740b",
+    "created_at": "2025-10-15T02:16:41Z",
+    "title": "The Great Gatsby",
+    "year": 2013,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 263,
+      "imdb": "tt0317705"
+    },
+    "uuid": "de9f4f37-5794-434e-88db-f4ac6508ff01",
+    "created_at": "2025-10-15T02:15:24Z",
+    "title": "The Incredibles",
+    "year": 2004,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 301,
+      "imdb": "tt0145487"
+    },
+    "uuid": "de398a3d-5f4d-4121-85a8-047242dd846e",
+    "created_at": "2019-09-19T18:21:53Z",
+    "title": "Spider-Man",
+    "year": 2002,
+    "watched_at": "2019-09-19T18:21:53Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 299,
+      "imdb": "tt0088763"
+    },
+    "uuid": "ddff5475-56cd-444b-98e3-f4652038b273",
+    "created_at": "2025-10-15T02:11:42Z",
+    "title": "Back to the Future",
+    "year": 1985,
+    "watched_at": "2025-10-15T02:20:54Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 268,
+      "imdb": "tt0114369"
+    },
+    "uuid": "d94ec16c-643c-4127-81df-6d4d27af480f",
+    "created_at": "2019-09-19T18:20:55Z",
+    "title": "Se7en",
+    "year": 1995,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 836,
+      "imdb": "tt0147800"
+    },
+    "uuid": "d85fe56b-9be1-4edb-a926-d6c0f2d694cf",
+    "created_at": "2025-10-15T02:12:28Z",
+    "title": "10 Things I Hate About You",
+    "year": 1999,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 653,
+      "imdb": "tt0104431"
+    },
+    "uuid": "d822a5cb-86f1-4ac2-a0c1-868b1590d888",
+    "created_at": "2025-10-15T02:18:38Z",
+    "title": "Home Alone 2: Lost in New York",
+    "year": 1992,
+    "watched_at": "2025-10-15T02:18:38Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 99,
+      "imdb": "tt2527336"
+    },
+    "uuid": "d6423a20-d8dd-4521-8fd4-050713a7e9a3",
+    "created_at": "2019-09-19T18:12:32Z",
+    "title": "Star Wars: The Last Jedi",
+    "year": 2017,
+    "watched_at": "2019-09-19T18:12:33Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 343855,
+      "imdb": "tt5950044"
+    },
+    "uuid": "d5d472c0-8bf0-483b-b2ab-6378aa6c96fa",
+    "created_at": "2025-09-28T18:58:05Z",
+    "title": "Superman",
+    "year": 2025,
+    "watched_at": "2025-10-14T22:47:04Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 342,
+      "imdb": "tt3890160"
+    },
+    "uuid": "d5b7b956-7357-43a1-a4fa-1f92387aa001",
+    "created_at": "2025-10-15T02:11:47Z",
+    "title": "Baby Driver",
+    "year": 2017,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 698,
+      "imdb": "tt0086190"
+    },
+    "uuid": "d55e956e-20f4-4d9f-9bb2-186d2e999cd2",
+    "created_at": "2025-10-15T02:14:32Z",
+    "title": "Return of the Jedi",
+    "year": 2021,
+    "watched_at": "2025-10-15T02:21:03Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 138,
+      "imdb": "tt0903624"
+    },
+    "uuid": "d4c2ca58-f7dc-4fc5-82cf-26eff8d308ed",
+    "created_at": "2025-10-15T02:13:36Z",
+    "title": "The Hobbit: An Unexpected Journey",
+    "year": 2012,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 180,
+      "imdb": "tt0458339"
+    },
+    "uuid": "d42b395b-4bba-4046-a682-d1c6a69fe663",
+    "created_at": "2025-10-15T02:09:38Z",
+    "title": "Captain America: The First Avenger",
+    "year": 2011,
+    "watched_at": "2025-10-15T02:09:38Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 68,
+      "imdb": "tt2250912"
+    },
+    "uuid": "d3ff6d88-18ba-4c55-9d6e-e00b4d3f956e",
+    "created_at": "2025-10-15T02:08:17Z",
+    "title": "Spider-Man: Homecoming",
+    "year": 2017,
+    "watched_at": "2025-10-15T02:08:18Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 2290,
+      "imdb": "tt0099088"
+    },
+    "uuid": "d3903d99-42fc-4f59-a1de-f230aa0d7a4b",
+    "created_at": "2025-10-15T02:19:41Z",
+    "title": "Back to the Future Part III",
+    "year": 1990,
+    "watched_at": "2025-10-15T02:19:42Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 213,
+      "imdb": "tt2488496"
+    },
+    "uuid": "d356ed86-effc-4d59-a145-727ae1b23546",
+    "created_at": "2025-10-15T02:14:41Z",
+    "title": "Star Wars: The Force Awakens",
+    "year": 2015,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 721,
+      "imdb": "tt0947798"
+    },
+    "uuid": "d34dd0ac-2c60-4003-b75d-ea39e0e9539d",
+    "created_at": "2019-09-19T18:21:21Z",
+    "title": "Black Swan",
+    "year": 2011,
+    "watched_at": "2019-09-19T18:21:22Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 15030,
+      "imdb": "tt0102926"
+    },
+    "uuid": "d348f0c0-4f92-4c20-8887-90daa3b09d5c",
+    "created_at": "2025-10-15T02:17:23Z",
+    "title": "The Silence of the Lambs",
+    "year": 1991,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 1344,
+      "imdb": "tt0100405"
+    },
+    "uuid": "d276c15c-9f60-4c17-8ae2-826753a112d6",
+    "created_at": "2025-10-15T02:12:31Z",
+    "title": "Pretty Woman",
+    "year": 1990,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 284,
+      "imdb": "tt0117060"
+    },
+    "uuid": "d230afda-20d5-411b-9785-d0c9435dc9b2",
+    "created_at": "2025-10-15T02:42:28Z",
+    "title": "Mission: Impossible",
+    "year": 1996,
+    "watched_at": "2025-10-15T02:42:28Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 1574,
+      "imdb": "tt0475293"
+    },
+    "uuid": "cf41ad4c-4dd9-4d0e-8496-c58953a0dfa0",
+    "created_at": "2025-10-15T02:11:44Z",
+    "title": "High School Musical",
+    "year": 2006,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 931,
+      "imdb": "tt0120783"
+    },
+    "uuid": "cefe4276-4a8e-4203-9fcc-394f61ffa36c",
+    "created_at": "2023-06-30T23:35:55Z",
+    "title": "The Parent Trap",
+    "year": 1998,
+    "watched_at": "2024-06-24T23:03:53Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 247,
+      "imdb": "tt0137523"
+    },
+    "uuid": "ce626032-5db2-4570-919d-6b6aeaa95f8c",
+    "created_at": "2019-09-19T18:08:03Z",
+    "title": "Fight Club",
+    "year": 1999,
+    "watched_at": "2019-09-19T18:08:04Z",
+    "is_watched": true,
+    "is_favorite": true,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 166019,
+      "imdb": "tt11564570"
+    },
+    "uuid": "ce245077-0b88-478c-9793-e20730be9b8c",
+    "created_at": "2023-01-04T14:54:31Z",
+    "title": "Glass Onion: A Knives Out Mystery",
+    "year": 2022,
+    "watched_at": "2023-01-04T14:54:31Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 287420,
+      "imdb": "tt15523010"
+    },
+    "uuid": "cd6afb85-04c8-4039-a961-f9a9ef289d29",
+    "created_at": "2021-10-11T06:26:37Z",
+    "title": "Dave Chappelle: The Closer",
+    "year": 2021,
+    "watched_at": "2021-12-05T17:26:34Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 1014,
+      "imdb": "tt0413267"
+    },
+    "uuid": "ccb08e41-8205-47dc-87fa-899b860dc28c",
+    "created_at": "2025-10-15T02:11:52Z",
+    "title": "Shrek the Third",
+    "year": 2007,
+    "watched_at": "2025-10-15T02:11:52Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 1323,
+      "imdb": "tt0088847"
+    },
+    "uuid": "cc7b78f6-3551-4253-a275-6c16b9c3c36d",
+    "created_at": "2019-09-19T18:18:25Z",
+    "title": "The Breakfast Club",
+    "year": 1985,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 1361,
+      "imdb": "tt0253474"
+    },
+    "uuid": "cc2ad04f-c7ec-4d9c-bc91-27df1218acce",
+    "created_at": "2025-10-15T02:17:35Z",
+    "title": "The Pianist",
+    "year": 2002,
+    "watched_at": "2025-10-15T02:17:35Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 424,
+      "imdb": "tt5013056"
+    },
+    "uuid": "ca4eee00-ea1d-4ded-b8c7-bb382ccaecae",
+    "created_at": "2025-10-15T02:35:35Z",
+    "title": "Dunkirk",
+    "year": 2017,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 528,
+      "imdb": "tt0434409"
+    },
+    "uuid": "c9b35df8-a4b9-4e95-b4fb-5ff199b9b6db",
+    "created_at": "2019-09-19T18:14:46Z",
+    "title": "V for Vendetta",
+    "year": 2006,
+    "watched_at": "2019-09-19T18:14:47Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 248,
+      "imdb": "tt0097757"
+    },
+    "uuid": "c8d407e2-a9db-4a88-b2ea-5e776dcd5f78",
+    "created_at": "2025-10-15T02:15:35Z",
+    "title": "The Little Mermaid",
+    "year": 1990,
+    "watched_at": "2025-10-15T02:15:36Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 12341,
+      "imdb": "tt3210258"
+    },
+    "uuid": "c793030a-a1e5-4746-acdf-60a06c612ec1",
+    "created_at": "2021-06-06T18:28:37Z",
+    "title": "Bo Burnham: What.",
+    "year": 2013,
+    "watched_at": "2021-07-23T04:50:24Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 35214,
+      "imdb": "tt8946378"
+    },
+    "uuid": "c5278a9a-77c8-483f-9806-93559e3902e7",
+    "created_at": "2025-10-15T02:16:33Z",
+    "title": "Knives Out",
+    "year": 2019,
+    "watched_at": "2025-10-15T02:16:33Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 159,
+      "imdb": "tt2096673"
+    },
+    "uuid": "c388061b-6d59-4e12-a512-dc175dc6716e",
+    "created_at": "2019-09-19T18:13:03Z",
+    "title": "Inside Out",
+    "year": 2015,
+    "watched_at": "2019-09-19T18:13:04Z",
+    "is_watched": true,
+    "is_favorite": true,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 2847,
+      "imdb": "tt0356150"
+    },
+    "uuid": "c04814f3-424b-4265-bf97-293a98815a5d",
+    "created_at": "2019-09-19T18:19:55Z",
+    "title": "EuroTrip",
+    "year": 2004,
+    "watched_at": "2019-09-19T18:19:56Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 1366,
+      "imdb": "tt0298203"
+    },
+    "uuid": "bfea00cd-5826-4b23-8f34-bf564a612988",
+    "created_at": "2019-09-19T18:14:57Z",
+    "title": "8 Mile",
+    "year": 2002,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 8,
+      "imdb": "tt4154756"
+    },
+    "uuid": "bf63e3d9-ee2d-4b7d-8a33-bde06f364456",
+    "created_at": "2019-09-19T18:09:14Z",
+    "title": "Avengers: Infinity War",
+    "year": 2018,
+    "watched_at": "2019-09-19T18:09:15Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 293,
+      "imdb": "tt0372784"
+    },
+    "uuid": "bd2e6693-3d05-44eb-b8a8-68ff96b636cd",
+    "created_at": "2019-09-19T18:22:31Z",
+    "title": "Batman Begins",
+    "year": 2005,
+    "watched_at": "2019-09-19T18:22:32Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 1775,
+      "imdb": "tt1637725"
+    },
+    "uuid": "bca9c67a-e91c-4df2-a624-1430bedea455",
+    "created_at": "2025-10-15T02:14:12Z",
+    "title": "Ted",
+    "year": 2012,
+    "watched_at": "2025-10-15T02:14:13Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 165,
+      "imdb": "tt0499549"
+    },
+    "uuid": "bc5eb84f-6e5d-45b0-97c1-96bf401dd59f",
+    "created_at": "2019-09-19T18:10:39Z",
+    "title": "Avatar",
+    "year": 2009,
+    "watched_at": "2019-09-19T18:10:40Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 14648,
+      "imdb": "tt0418279"
+    },
+    "uuid": "bc180014-4bd3-40a1-bd0f-01fb8fa79dc0",
+    "created_at": "2025-10-15T02:35:50Z",
+    "title": "Transformers",
+    "year": 2007,
+    "watched_at": "2025-10-15T02:35:51Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 131079,
+      "imdb": "tt0816692"
+    },
+    "uuid": "bc1542c4-e72f-4dd4-bb80-2d89bd6c6199",
+    "created_at": "2019-09-19T18:07:07Z",
+    "title": "Interstellar",
+    "year": 2014,
+    "watched_at": "2019-09-19T18:07:10Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 339957,
+      "imdb": "tt22022452"
+    },
+    "uuid": "bb52ce42-a7e5-482c-8127-8a53283965ac",
+    "created_at": "2024-06-17T02:52:23Z",
+    "title": "Inside Out 2",
+    "year": 2024,
+    "watched_at": "2024-06-17T02:52:36Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 806,
+      "imdb": "tt0377092"
+    },
+    "uuid": "b9298536-62c6-4fc9-b8aa-86d48d1f1d5d",
+    "created_at": "2019-09-19T18:08:43Z",
+    "title": "Mean Girls",
+    "year": 2004,
+    "watched_at": "2019-09-19T18:08:43Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 324,
+      "imdb": "tt0095016"
+    },
+    "uuid": "b814c966-a55a-4a24-9e9c-2c7c72413910",
+    "created_at": "2025-10-15T02:39:40Z",
+    "title": "Die Hard",
+    "year": 1988,
+    "watched_at": "2025-10-15T02:39:41Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 664,
+      "imdb": "tt0780504"
+    },
+    "uuid": "b7d687f8-4eb5-4eac-ba1b-579a56288073",
+    "created_at": "2025-10-15T02:39:23Z",
+    "title": "Drive",
+    "year": 2011,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 200,
+      "imdb": "tt0369610"
+    },
+    "uuid": "b7b9dc4a-8278-47a7-9201-8588b6877bdc",
+    "created_at": "2025-10-15T02:11:15Z",
+    "title": "Jurassic World",
+    "year": 2015,
+    "watched_at": "2025-10-15T02:11:16Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 275,
+      "imdb": "tt0068646"
+    },
+    "uuid": "b797fe58-6ebe-4bcd-840d-f5fa0d51758e",
+    "created_at": "2019-09-19T18:22:17Z",
+    "title": "The Godfather",
+    "year": 1972,
+    "watched_at": "2019-09-19T18:22:18Z",
+    "is_watched": true,
+    "is_favorite": true,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 100418,
+      "imdb": "tt0119567"
+    },
+    "uuid": "b78de30e-5452-4dff-b770-565304d995c0",
+    "created_at": "2025-10-15T02:37:54Z",
+    "title": "The Lost World: Jurassic Park",
+    "year": 1997,
+    "watched_at": "2025-10-15T02:37:54Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 118,
+      "imdb": "tt3498820"
+    },
+    "uuid": "b76dd8fe-8dfd-4a6a-b296-402dc39f077a",
+    "created_at": "2019-09-19T18:13:30Z",
+    "title": "Captain America: Civil War",
+    "year": 2016,
+    "watched_at": "2019-09-19T18:13:31Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 321,
+      "imdb": "tt2380307"
+    },
+    "uuid": "b708d326-c009-43ca-b630-4743e033717b",
+    "created_at": "2019-09-19T18:08:25Z",
+    "title": "Coco",
+    "year": 2018,
+    "watched_at": "2019-09-19T18:08:25Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 258,
+      "imdb": "tt1323594"
+    },
+    "uuid": "b6e70fdc-fbb7-49ea-bc21-2ed7c4f2a777",
+    "created_at": "2025-10-15T02:15:29Z",
+    "title": "Despicable Me",
+    "year": 2010,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 116,
+      "imdb": "tt0468569"
+    },
+    "uuid": "b6e6e8d7-15f5-419e-8f5d-8c9d33c8320f",
+    "created_at": "2019-09-19T18:08:45Z",
+    "title": "The Dark Knight",
+    "year": 2008,
+    "watched_at": "2019-09-19T18:08:47Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 131153,
+      "imdb": "tt7653254"
+    },
+    "uuid": "b68743f8-2aeb-491c-a52b-bf39abd17eaa",
+    "created_at": "2025-10-15T02:17:39Z",
+    "title": "Marriage Story",
+    "year": 2019,
+    "watched_at": "2025-10-15T02:17:41Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 157,
+      "imdb": "tt0167261"
+    },
+    "uuid": "b6480723-c7ce-4cd7-b889-5b21d0dfe741",
+    "created_at": "2025-10-15T02:16:29Z",
+    "title": "The Lord of the Rings: The Two Towers",
+    "year": 2002,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 887,
+      "imdb": "tt0337563"
+    },
+    "uuid": "b5d49082-1cf5-4df3-b124-c44a588cf15b",
+    "created_at": "2019-09-19T18:22:36Z",
+    "title": "13 Going on 30",
+    "year": 2004,
+    "watched_at": "2019-09-19T18:22:37Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 16721,
+      "imdb": "tt1745960"
+    },
+    "uuid": "b58f2f93-ea2f-4150-b7ca-33ff52c34339",
+    "created_at": "2025-10-15T02:16:59Z",
+    "title": "Top Gun: Maverick",
+    "year": 2022,
+    "watched_at": "2025-10-15T02:17:00Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 5024,
+      "imdb": "tt6105098"
+    },
+    "uuid": "b493c854-4b80-45fb-81ab-78dd92486883",
+    "created_at": "2019-09-19T18:07:26Z",
+    "title": "The Lion King",
+    "year": 2019,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 1167,
+      "imdb": "tt0117571"
+    },
+    "uuid": "ad985c24-08fc-4399-9c86-4d976cf5b5dd",
+    "created_at": "2025-10-15T02:07:12Z",
+    "title": "Scream",
+    "year": 1997,
+    "watched_at": "2025-10-15T02:07:12Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 1240,
+      "imdb": "tt0120382"
+    },
+    "uuid": "acfcbfce-eda2-4143-a175-d442a75dea8c",
+    "created_at": "2019-09-19T18:12:50Z",
+    "title": "The Truman Show",
+    "year": 1998,
+    "watched_at": "2019-09-19T18:12:50Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 6494,
+      "imdb": "tt6146586"
+    },
+    "uuid": "ac2f2b25-caec-49be-aff6-e5d0baca3d50",
+    "created_at": "2025-10-15T02:13:15Z",
+    "title": "John Wick: Chapter 3 - Parabellum",
+    "year": 2019,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 607,
+      "imdb": "tt1670345"
+    },
+    "uuid": "ab756788-fd39-454f-bcaa-16811781dab0",
+    "created_at": "2019-09-19T18:18:26Z",
+    "title": "Now You See Me",
+    "year": 2013,
+    "watched_at": "2019-09-19T18:18:26Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 342946,
+      "imdb": "tt14364480"
+    },
+    "uuid": "ab60854c-c078-444c-a69e-e92d98b495a1",
+    "created_at": "2026-01-12T00:10:21Z",
+    "title": "Wake Up Dead Man: A Knives Out Mystery",
+    "year": 2025,
+    "watched_at": "2026-01-12T15:35:59Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 2007,
+      "imdb": "tt0109040"
+    },
+    "uuid": "ab347866-3bf8-4e87-a784-781966c1a088",
+    "created_at": "2026-05-28T01:42:56Z",
+    "title": "Ace Ventura: Pet Detective",
+    "year": 1994,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 1605,
+      "imdb": "tt0096874"
+    },
+    "uuid": "aaafe3da-d446-4677-afb2-09c81f31f505",
+    "created_at": "2019-09-19T18:21:54Z",
+    "title": "Back to the Future Part II",
+    "year": 1989,
+    "watched_at": "2019-09-19T18:21:56Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 13333,
+      "imdb": "tt6334354"
+    },
+    "uuid": "a9b902e6-73de-41a4-a681-e71ad4ee360d",
+    "created_at": "2021-08-09T05:23:50Z",
+    "title": "The Suicide Squad",
+    "year": 2021,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 397,
+      "imdb": "tt0361748"
+    },
+    "uuid": "a93e8a04-dad7-40bb-8c02-9fc6352532c0",
+    "created_at": "2025-10-15T02:34:48Z",
+    "title": "Inglourious Basterds",
+    "year": 2009,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 633,
+      "imdb": "tt0351283"
+    },
+    "uuid": "a8f9787d-4883-4974-a02b-6ac8337a7c5b",
+    "created_at": "2025-10-15T02:10:05Z",
+    "title": "Madagascar",
+    "year": 2005,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 40752,
+      "imdb": "tt5034838"
+    },
+    "uuid": "a89b4962-d6f3-4f90-9e69-965be52f31a7",
+    "created_at": "2025-10-15T02:38:30Z",
+    "title": "Godzilla vs. Kong",
+    "year": 2021,
+    "watched_at": "2025-10-15T02:38:32Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 12999,
+      "imdb": "tt7131622"
+    },
+    "uuid": "a79db4b0-be28-4a68-a7f0-2ad03964f4cc",
+    "created_at": "2019-08-21T19:50:05Z",
+    "title": "Once Upon a Time... in Hollywood",
+    "year": 2019,
+    "watched_at": "2019-09-19T18:07:23Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 452,
+      "imdb": "tt0356910"
+    },
+    "uuid": "a7835401-75f5-4177-ac43-3b7d59de41b9",
+    "created_at": "2025-10-15T02:11:49Z",
+    "title": "Mr. & Mrs. Smith",
+    "year": 2005,
+    "watched_at": "2025-10-15T02:11:49Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 1338,
+      "imdb": "tt1250777"
+    },
+    "uuid": "a6a68855-1532-408f-b269-0a37db294f89",
+    "created_at": "2025-10-15T02:41:35Z",
+    "title": "Kick-Ass",
+    "year": 2011,
+    "watched_at": "2025-10-15T02:41:35Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 219,
+      "imdb": "tt2543164"
+    },
+    "uuid": "a51f2623-1ecb-4ce6-bb46-494e0a8a59d8",
+    "created_at": "2019-09-19T18:21:12Z",
+    "title": "Arrival",
+    "year": 2016,
+    "watched_at": "2019-09-19T18:21:13Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 569,
+      "imdb": "tt0120815"
+    },
+    "uuid": "a4127b4e-08a9-47b9-b981-f5d2f97b1b59",
+    "created_at": "2025-10-15T02:17:25Z",
+    "title": "Saving Private Ryan",
+    "year": 1998,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 48,
+      "imdb": "tt1825683"
+    },
+    "uuid": "a3f59c5f-15ff-4990-804a-3a3d98c8d609",
+    "created_at": "2019-08-21T19:49:34Z",
+    "title": "Black Panther",
+    "year": 2018,
+    "watched_at": "2019-08-21T19:49:34Z",
+    "is_watched": true,
+    "is_favorite": true,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 875,
+      "imdb": "tt0121766"
+    },
+    "uuid": "a3eb5217-89a9-4a5c-b699-7aadbae1865c",
+    "created_at": "2025-10-15T02:14:39Z",
+    "title": "Star Wars: Episode III – Revenge of the Sith",
+    "year": 2005,
+    "watched_at": "2025-10-15T02:21:19Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 337,
+      "imdb": "tt0119303"
+    },
+    "uuid": "a37e9a5e-fc7f-4f72-ae6a-96de1fca63c5",
+    "created_at": "2025-10-15T02:18:50Z",
+    "title": "Home Alone 3",
+    "year": 1997,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 140392,
+      "imdb": "tt13058290"
+    },
+    "uuid": "a37a1f41-bc32-445b-a03c-434f18138050",
+    "created_at": "2022-10-29T06:00:04Z",
+    "title": "BLACKPINK: Light Up the Sky",
+    "year": 2020,
+    "watched_at": "2022-10-29T06:00:11Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 9210,
+      "imdb": "tt3521164"
+    },
+    "uuid": "a0831e7e-ed0d-459e-89ae-f72b389470b5",
+    "created_at": "2025-10-15T02:09:09Z",
+    "title": "Moana",
+    "year": 2016,
+    "watched_at": "2025-10-15T02:09:10Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 183,
+      "imdb": "tt0119654"
+    },
+    "uuid": "9faef59c-80ec-4a57-866e-99ad2038a3ce",
+    "created_at": "2025-10-15T02:12:53Z",
+    "title": "Men in Black",
+    "year": 1997,
+    "watched_at": "2025-10-15T02:12:54Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 10677,
+      "imdb": "tt6806448"
+    },
+    "uuid": "9ec9c87a-b3c3-4783-9f53-22503fc814f2",
+    "created_at": "2023-05-21T04:00:14Z",
+    "title": "Fast & Furious Presents: Hobbs & Shaw",
+    "year": 2019,
+    "watched_at": "2023-05-21T04:00:14Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 592,
+      "imdb": "tt0120762"
+    },
+    "uuid": "9e5e9ef7-8976-4b8c-8cda-8d4aad85b20a",
+    "created_at": "2025-10-15T02:15:19Z",
+    "title": "Mulan",
+    "year": 1998,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 287533,
+      "imdb": "tt15398776"
+    },
+    "uuid": "9adb5ec5-a5c7-4cc8-8b10-b69f8944bfbf",
+    "created_at": "2025-10-15T02:12:34Z",
+    "title": "Oppenheimer",
+    "year": 2023,
+    "watched_at": "2025-10-15T02:12:34Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 934,
+      "imdb": "tt0332452"
+    },
+    "uuid": "9a66b737-c394-400d-90ba-147f5c8ceba0",
+    "created_at": "2025-10-15T02:38:46Z",
+    "title": "Troy",
+    "year": 2004,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 811,
+      "imdb": "tt0486576"
+    },
+    "uuid": "98d4f9bb-79e7-4147-b366-d3a62053b38a",
+    "created_at": "2025-10-15T02:37:17Z",
+    "title": "Fantastic Four: Rise of the Silver Surfer",
+    "year": 2007,
+    "watched_at": "2025-10-15T02:37:17Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 145,
+      "imdb": "tt1211837"
+    },
+    "uuid": "98cc1928-fa5e-4c00-a0e7-762d1f73a1fc",
+    "created_at": "2019-09-19T18:11:24Z",
+    "title": "Doctor Strange",
+    "year": 2016,
+    "watched_at": "2019-09-19T18:11:25Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 12879,
+      "imdb": "tt2527338"
+    },
+    "uuid": "985b2cb5-c42c-410b-a762-c56df299710a",
+    "created_at": "2025-10-15T02:14:43Z",
+    "title": "Star Wars: The Rise of Skywalker",
+    "year": 2019,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 169,
+      "imdb": "tt0133093"
+    },
+    "uuid": "978899c4-5194-4568-b922-0bd2874c4c1a",
+    "created_at": "2019-09-19T18:09:29Z",
+    "title": "The Matrix",
+    "year": 1999,
+    "watched_at": "2019-09-19T18:09:30Z",
+    "is_watched": true,
+    "is_favorite": true,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 312,
+      "imdb": "tt0264464"
+    },
+    "uuid": "975aca7a-33e3-4817-8822-6f66761229bb",
+    "created_at": "2019-09-19T18:14:49Z",
+    "title": "Catch Me If You Can",
+    "year": 2002,
+    "watched_at": "2019-09-19T18:14:50Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 382,
+      "imdb": "tt0077631"
+    },
+    "uuid": "973b0d4b-b369-4206-81fb-6c4d218aa5c6",
+    "created_at": "2019-09-19T18:12:36Z",
+    "title": "Grease",
+    "year": 1978,
+    "watched_at": "2019-09-19T18:12:36Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 458,
+      "imdb": "tt0268380"
+    },
+    "uuid": "9722666f-dbc4-41cd-a917-2bd26e3ef21c",
+    "created_at": "2025-10-15T02:09:42Z",
+    "title": "Ice Age",
+    "year": 2002,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 41517,
+      "imdb": "tt6751668"
+    },
+    "uuid": "96e53d6d-0f77-452b-ad3b-cd321143a34d",
+    "created_at": "2020-01-15T13:09:50Z",
+    "title": "Parasite",
+    "year": 2019,
+    "watched_at": "2020-02-09T19:56:08Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 383,
+      "imdb": "tt1392190"
+    },
+    "uuid": "96c4e346-6268-47d5-b2dd-1eecf6aa147b",
+    "created_at": "2019-09-19T18:14:29Z",
+    "title": "Mad Max: Fury Road",
+    "year": 2015,
+    "watched_at": "2019-09-19T18:14:31Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 146582,
+      "imdb": "tt8097030"
+    },
+    "uuid": "9639167d-e53e-4a6e-9ec2-61628bc65858",
+    "created_at": "2022-03-21T00:47:07Z",
+    "title": "Turning Red",
+    "year": 2022,
+    "watched_at": "2022-03-30T02:04:26Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 553,
+      "imdb": "tt0234215"
+    },
+    "uuid": "95bc823e-4707-445a-8cdb-fffc7c113977",
+    "created_at": "2025-10-15T02:38:05Z",
+    "title": "The Matrix Reloaded",
+    "year": 2003,
+    "watched_at": "2025-10-15T02:38:08Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 360700,
+      "imdb": "tt27543632"
+    },
+    "uuid": "9398fd72-c455-465a-b594-b6e248a5f594",
+    "created_at": "2026-06-17T06:04:54Z",
+    "title": "The Housemaid",
+    "year": 2025,
+    "watched_at": "2026-06-23T01:55:27Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 91,
+      "imdb": "tt5463162"
+    },
+    "uuid": "935896b6-e802-4781-97f5-bd7bb66b4162",
+    "created_at": "2025-10-15T02:10:06Z",
+    "title": "Deadpool 2",
+    "year": 2018,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 71,
+      "imdb": "tt0076759"
+    },
+    "uuid": "9329597a-693d-4df9-8855-f524e347fd92",
+    "created_at": "2025-10-15T02:14:19Z",
+    "title": "Star Wars",
+    "year": 2022,
+    "watched_at": "2025-10-15T02:20:56Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 228,
+      "imdb": "tt0110912"
+    },
+    "uuid": "927d1c54-aa30-48fa-964e-01170d2077cd",
+    "created_at": "2019-09-19T18:10:15Z",
+    "title": "Pulp Fiction",
+    "year": 1995,
+    "watched_at": "2019-09-19T18:10:16Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 131117,
+      "imdb": "tt2948372"
+    },
+    "uuid": "91e579c9-7b9f-49a2-b63b-1e165f79d50b",
+    "created_at": "2021-01-10T22:00:35Z",
+    "title": "Soul",
+    "year": 2020,
+    "watched_at": "2021-07-23T04:49:47Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 9846,
+      "imdb": "tt6856242"
+    },
+    "uuid": "907c43d4-92e7-4351-8662-d679bbfa1dba",
+    "created_at": "2025-10-15T02:19:21Z",
+    "title": "The King's Man",
+    "year": 2022,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 281,
+      "imdb": "tt0458352"
+    },
+    "uuid": "903a576e-a716-4abc-b69b-3a1003d9d5af",
+    "created_at": "2025-10-15T02:10:35Z",
+    "title": "The Devil Wears Prada",
+    "year": 2006,
+    "watched_at": "2025-10-15T02:10:36Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 500,
+      "imdb": "tt0121765"
+    },
+    "uuid": "8fc65596-1cfd-4fe1-a263-370f2c426f81",
+    "created_at": "2025-10-15T02:14:02Z",
+    "title": "Star Wars: Episode II – Attack of the Clones",
+    "year": 2002,
+    "watched_at": "2025-10-15T02:14:02Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 6187,
+      "imdb": "tt1160419"
+    },
+    "uuid": "8ef12c09-c030-4ccf-ba3e-ed313393a427",
+    "created_at": "2021-12-29T20:37:50Z",
+    "title": "Dune: Part One",
+    "year": 2021,
+    "watched_at": "2022-01-08T18:57:06Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 5483,
+      "imdb": "tt1630029"
+    },
+    "uuid": "8ed79c61-2216-477a-a52e-871d7895ca2b",
+    "created_at": "2022-12-18T18:53:09Z",
+    "title": "Avatar: The Way of Water",
+    "year": 2022,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 229,
+      "imdb": "tt0110475"
+    },
+    "uuid": "8e76c65a-9440-4e12-9ffa-84a4c2fb958c",
+    "created_at": "2025-10-15T02:11:13Z",
+    "title": "The Mask",
+    "year": 1994,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 1168,
+      "imdb": "tt0448157"
+    },
+    "uuid": "8d85df5b-0ffb-450a-a32e-7eab9665366a",
+    "created_at": "2025-10-15T02:17:38Z",
+    "title": "Hancock",
+    "year": 2008,
+    "watched_at": "2025-10-15T02:17:38Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 344251,
+      "imdb": "tt11378946"
+    },
+    "uuid": "8cfb0b06-8564-470e-b42e-475286ae60b3",
+    "created_at": "2026-05-27T23:30:29Z",
+    "title": "Michael",
+    "year": 2026,
+    "watched_at": "2026-05-27T23:30:29Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 419,
+      "imdb": "tt0172495"
+    },
+    "uuid": "8c4a0e12-e811-4729-b953-6f6074db9e5b",
+    "created_at": "2025-10-15T02:16:38Z",
+    "title": "Gladiator",
+    "year": 2000,
+    "watched_at": "2025-10-15T02:16:38Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 114,
+      "imdb": "tt0974015"
+    },
+    "uuid": "8b24570f-e6b1-4271-9f74-f6ea0bedb1eb",
+    "created_at": "2025-10-15T02:12:22Z",
+    "title": "Justice League",
+    "year": 2017,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 128,
+      "imdb": "tt0373889"
+    },
+    "uuid": "8acdf7f7-88d1-4e10-92d5-296f7b64c50e",
+    "created_at": "2019-09-19T18:13:39Z",
+    "title": "Harry Potter and the Order of the Phoenix",
+    "year": 2007,
+    "watched_at": "2019-09-19T18:13:39Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 70,
+      "imdb": "tt2737304"
+    },
+    "uuid": "8a142746-1fad-4c07-91c1-4cf970940c33",
+    "created_at": "2019-09-19T18:12:19Z",
+    "title": "Bird Box",
+    "year": 2018,
+    "watched_at": "2019-09-19T18:12:23Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 141361,
+      "imdb": "tt13103876"
+    },
+    "uuid": "89c78cbc-7e82-4d72-b959-3c5dca8ff482",
+    "created_at": "2021-11-07T23:29:59Z",
+    "title": "Savage X Fenty Show Vol. 2",
+    "year": 2020,
+    "watched_at": "2021-12-05T17:26:13Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 587,
+      "imdb": "tt0480249"
+    },
+    "uuid": "892577e5-13de-45db-ad3b-be59bcb6df9b",
+    "created_at": "2019-09-19T18:22:43Z",
+    "title": "I Am Legend",
+    "year": 2007,
+    "watched_at": "2019-09-19T18:22:44Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 334,
+      "imdb": "tt0120915"
+    },
+    "uuid": "8727b86b-59cd-437b-89a7-40d2003155df",
+    "created_at": "2025-10-15T02:14:37Z",
+    "title": "Star Wars: Episode I – The Phantom Menace",
+    "year": 1999,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 13121,
+      "imdb": "tt0113497"
+    },
+    "uuid": "831f05ea-de4a-44a8-8f28-83b208a05da1",
+    "created_at": "2025-10-15T02:10:53Z",
+    "title": "Jumanji",
+    "year": 1996,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 331939,
+      "imdb": "tt6710474"
+    },
+    "uuid": "806dfa10-ad40-4e60-a878-ba49a8326f03",
+    "created_at": "2025-10-15T02:36:11Z",
+    "title": "Everything Everywhere All at Once",
+    "year": 2022,
+    "watched_at": "2025-10-15T02:36:12Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 604,
+      "imdb": "tt0118799"
+    },
+    "uuid": "8057d93e-9f39-450a-96b6-461b1b14e652",
+    "created_at": "2019-09-19T18:11:06Z",
+    "title": "Life Is Beautiful",
+    "year": 1999,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 358595,
+      "imdb": "tt31193180"
+    },
+    "uuid": "7f7f4dd8-dc54-4198-a2ad-2cbc362044d0",
+    "created_at": "2026-01-12T00:10:17Z",
+    "title": "Sinners",
+    "year": 2025,
+    "watched_at": "2026-04-27T19:50:34Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 270,
+      "imdb": "tt5052448"
+    },
+    "uuid": "7f25e25a-1786-4f38-a783-c628ea3a7323",
+    "created_at": "2019-09-19T18:21:59Z",
+    "title": "Get Out",
+    "year": 2017,
+    "watched_at": "2019-09-19T18:22:00Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 243,
+      "imdb": "tt0343818"
+    },
+    "uuid": "7e86e6bd-3243-47e8-b259-eea4f6a0af30",
+    "created_at": "2025-10-15T02:37:42Z",
+    "title": "I, Robot",
+    "year": 2004,
+    "watched_at": "2025-10-15T02:37:42Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 335,
+      "imdb": "tt2084970"
+    },
+    "uuid": "7e43368d-eb1c-4e03-8ecf-86c598245419",
+    "created_at": "2025-10-15T02:16:57Z",
+    "title": "The Imitation Game",
+    "year": 2014,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 641,
+      "imdb": "tt0066921"
+    },
+    "uuid": "7d427feb-c695-4451-8266-f32f55276ab0",
+    "created_at": "2019-09-19T18:21:26Z",
+    "title": "A Clockwork Orange",
+    "year": 1971,
+    "watched_at": "2019-09-19T18:21:28Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 9496,
+      "imdb": "tt0180093"
+    },
+    "uuid": "7d147387-3321-447b-8fba-a43a823958c0",
+    "created_at": "2019-09-19T18:22:03Z",
+    "title": "Requiem for a Dream",
+    "year": 2000,
+    "watched_at": "2019-09-19T18:22:07Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 318407,
+      "imdb": "tt16116174"
+    },
+    "uuid": "792fb175-8406-40c6-bd43-358f1c0d790e",
+    "created_at": "2022-01-05T15:22:56Z",
+    "title": "Harry Potter 20th Anniversary: Return to Hogwarts",
+    "year": 2021,
+    "watched_at": "2022-01-05T15:23:30Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 7644,
+      "imdb": "tt7286456"
+    },
+    "uuid": "78a0d677-5e7e-423d-a0ab-b669754885f1",
+    "created_at": "2019-10-15T19:20:35Z",
+    "title": "Joker",
+    "year": 2019,
+    "watched_at": "2019-10-15T19:20:47Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 315,
+      "imdb": "tt1049413"
+    },
+    "uuid": "780fa612-3916-40e9-a1c3-6b2e75197395",
+    "created_at": "2025-10-15T02:09:11Z",
+    "title": "Up",
+    "year": 2009,
+    "watched_at": "2025-10-15T02:09:12Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 1044,
+      "imdb": "tt1659337"
+    },
+    "uuid": "75a7a892-832e-4505-a1d2-6d936577f3f9",
+    "created_at": "2019-09-19T18:11:34Z",
+    "title": "The Perks of Being a Wallflower",
+    "year": 2013,
+    "watched_at": "2019-09-19T18:11:39Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 132448,
+      "imdb": "tt10872600"
+    },
+    "uuid": "758d716d-5a34-4c48-8a79-4fa2416e2a91",
+    "created_at": "2021-12-29T20:36:37Z",
+    "title": "Spider-Man: No Way Home",
+    "year": 2021,
+    "watched_at": "2021-12-29T20:36:45Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 60871,
+      "imdb": "tt0120903"
+    },
+    "uuid": "7509b172-6138-4aec-bdd8-b3e081cc310a",
+    "created_at": "2025-10-15T02:13:50Z",
+    "title": "X-Men",
+    "year": 2000,
+    "watched_at": "2025-10-15T02:13:51Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 338502,
+      "imdb": "tt13327038"
+    },
+    "uuid": "73e4c862-094a-4144-ac11-8b0e31603c5b",
+    "created_at": "2022-09-20T00:47:00Z",
+    "title": "Do Revenge",
+    "year": 2022,
+    "watched_at": "2022-10-13T00:28:39Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 795,
+      "imdb": "tt0462538"
+    },
+    "uuid": "73b2ad11-a9e0-4685-8a07-f149b9e2609c",
+    "created_at": "2025-10-15T02:19:51Z",
+    "title": "The Simpsons Movie",
+    "year": 2007,
+    "watched_at": "2025-10-15T02:20:18Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 26,
+      "imdb": "tt2015381"
+    },
+    "uuid": "717a64a7-8040-4c6b-88e2-3552e890fb54",
+    "created_at": "2019-09-19T18:15:11Z",
+    "title": "Guardians of the Galaxy",
+    "year": 2014,
+    "watched_at": "2019-09-19T18:15:12Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 746,
+      "imdb": "tt1386697"
+    },
+    "uuid": "70896469-17b7-4ec0-bbb5-2c4c03dd561b",
+    "created_at": "2019-09-19T18:09:55Z",
+    "title": "Suicide Squad",
+    "year": 2016,
+    "watched_at": "2019-09-19T18:09:55Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 358924,
+      "imdb": "tt23724682"
+    },
+    "uuid": "70339ae6-eff0-4ef3-a050-20e66729dca0",
+    "created_at": "2026-05-07T02:20:16Z",
+    "title": "Outcome",
+    "year": 2026,
+    "watched_at": "2026-05-09T19:29:28Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 67,
+      "imdb": "tt3896198"
+    },
+    "uuid": "701ea1ba-34df-4fa1-b4b1-29fc283c2d0c",
+    "created_at": "2019-09-19T18:12:57Z",
+    "title": "Guardians of the Galaxy Vol. 2",
+    "year": 2017,
+    "watched_at": "2019-09-19T18:12:58Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 139,
+      "imdb": "tt3783958"
+    },
+    "uuid": "6fa44b20-3fab-4bfe-9865-4737d35f98e5",
+    "created_at": "2025-10-15T02:10:47Z",
+    "title": "La La Land",
+    "year": 2017,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 473,
+      "imdb": "tt0948470"
+    },
+    "uuid": "6ec57699-2b16-4a41-90ee-f7b4c0601654",
+    "created_at": "2025-10-15T02:10:44Z",
+    "title": "The Amazing Spider-Man",
+    "year": 2012,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 131652,
+      "imdb": "tt10954364"
+    },
+    "uuid": "6de7c9b0-8e92-4719-96f3-7d096f6e28a8",
+    "created_at": "2021-11-07T23:30:00Z",
+    "title": "Savage X Fenty Show",
+    "year": 2019,
+    "watched_at": "2021-12-05T17:26:48Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 949,
+      "imdb": "tt0119217"
+    },
+    "uuid": "6d46fe13-36f4-4b60-86ce-40c909ba59f8",
+    "created_at": "2025-10-15T02:20:06Z",
+    "title": "Good Will Hunting",
+    "year": 1997,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 470,
+      "imdb": "tt0088247"
+    },
+    "uuid": "6ced083f-f219-4788-946b-8df98ab7ac69",
+    "created_at": "2025-10-15T02:39:10Z",
+    "title": "The Terminator",
+    "year": 1984,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 1508,
+      "imdb": "tt0421715"
+    },
+    "uuid": "6b3b0e9a-d8b3-4fed-b95d-1b3a298d4253",
+    "created_at": "2025-10-15T02:12:56Z",
+    "title": "The Curious Case of Benjamin Button",
+    "year": 2009,
+    "watched_at": "2025-10-15T02:12:56Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 628,
+      "imdb": "tt1232829"
+    },
+    "uuid": "6b3169a0-5b1c-4af0-9532-865e255e44c4",
+    "created_at": "2025-10-15T02:38:58Z",
+    "title": "21 Jump Street",
+    "year": 2012,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 323,
+      "imdb": "tt0082971"
+    },
+    "uuid": "6b2a927c-a48f-4cec-8305-86d13bedb4e6",
+    "created_at": "2025-10-15T02:39:15Z",
+    "title": "Raiders of the Lost Ark",
+    "year": 1981,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 711,
+      "imdb": "tt1798709"
+    },
+    "uuid": "69eac434-2b1f-48af-ab17-f4d89e0e254d",
+    "created_at": "2019-09-19T18:14:37Z",
+    "title": "Her",
+    "year": 2014,
+    "watched_at": "2019-09-19T18:14:38Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 1754,
+      "imdb": "tt2980516"
+    },
+    "uuid": "69a92a59-a05f-4979-9c1f-982c41a78fb7",
+    "created_at": "2025-10-15T02:17:14Z",
+    "title": "The Theory of Everything",
+    "year": 2015,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 863,
+      "imdb": "tt0211915"
+    },
+    "uuid": "66099a79-a842-4973-94cc-93690f22fdde",
+    "created_at": "2019-09-19T18:21:50Z",
+    "title": "Amélie",
+    "year": 2002,
+    "watched_at": "2019-09-19T18:21:51Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 355416,
+      "imdb": "tt30144839"
+    },
+    "uuid": "64a608a4-fe51-4c50-8f52-3f0049721669",
+    "created_at": "2025-10-14T22:47:25Z",
+    "title": "One Battle After Another",
+    "year": 2025,
+    "watched_at": "2025-10-14T22:47:25Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 346729,
+      "imdb": "tt12042730"
+    },
+    "uuid": "63e60b10-630b-4b01-b95a-93ff0bd89bfe",
+    "created_at": "2026-05-27T06:24:08Z",
+    "title": "Project Hail Mary",
+    "year": 2026,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 6389,
+      "imdb": "tt0316654"
+    },
+    "uuid": "63bcc9d5-b150-456e-96e6-6ea9ab042bcc",
+    "created_at": "2025-10-15T02:09:23Z",
+    "title": "Spider-Man 2",
+    "year": 2004,
+    "watched_at": "2025-10-15T02:09:24Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 351035,
+      "imdb": "tt31956415"
+    },
+    "uuid": "62b9fa50-bc85-4227-8f88-427cb10b5761",
+    "created_at": "2025-10-14T22:47:34Z",
+    "title": "Freakier Friday",
+    "year": 2025,
+    "watched_at": "2025-10-14T22:47:36Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 30526,
+      "imdb": "tt8579674"
+    },
+    "uuid": "6254be80-6383-4767-961e-2f13d98e2676",
+    "created_at": "2025-10-15T02:12:23Z",
+    "title": "1917",
+    "year": 2020,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 558,
+      "imdb": "tt1130884"
+    },
+    "uuid": "622dc8a7-48fb-444b-98ed-6c7c831dbe6c",
+    "created_at": "2019-09-19T18:14:17Z",
+    "title": "Shutter Island",
+    "year": 2010,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 652,
+      "imdb": "tt0770828"
+    },
+    "uuid": "61a18174-11ff-453c-ae53-5beefa08be03",
+    "created_at": "2025-10-15T02:12:25Z",
+    "title": "Man of Steel",
+    "year": 2013,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 1211,
+      "imdb": "tt1392170"
+    },
+    "uuid": "6039b24b-786f-4682-a4f9-4cb1f685b466",
+    "created_at": "2019-09-19T18:21:17Z",
+    "title": "The Hunger Games",
+    "year": 2012,
+    "watched_at": "2019-09-19T18:21:17Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 814,
+      "imdb": "tt0086250"
+    },
+    "uuid": "5bc38757-6010-45b6-8ed3-95706daeb3d5",
+    "created_at": "2025-10-15T02:17:56Z",
+    "title": "Scarface",
+    "year": 1984,
+    "watched_at": "2025-10-15T02:18:05Z",
+    "is_watched": true,
+    "is_favorite": true,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 63,
+      "imdb": "tt0295297"
+    },
+    "uuid": "5a432bdc-e493-410b-bee8-af93095c6fcf",
+    "created_at": "2019-08-21T19:49:31Z",
+    "title": "Harry Potter and the Chamber of Secrets",
+    "year": 2002,
+    "watched_at": "2019-08-21T19:49:31Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 5639,
+      "imdb": "tt2274648"
+    },
+    "uuid": "5655af3a-2fbd-46a2-893f-63c37d74e083",
+    "created_at": "2025-10-15T02:38:37Z",
+    "title": "Hellboy",
+    "year": 2019,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 908,
+      "imdb": "tt0266697"
+    },
+    "uuid": "5612c6c1-f020-4493-9b9b-fb498e2501d7",
+    "created_at": "2025-10-15T02:13:54Z",
+    "title": "Kill Bill: Vol. 1",
+    "year": 2004,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 367,
+      "imdb": "tt3748528"
+    },
+    "uuid": "554efc3f-2640-45f2-8fd3-41fe03118f32",
+    "created_at": "2025-10-15T02:14:33Z",
+    "title": "Rogue One: A Star Wars Story",
+    "year": 2016,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 131199,
+      "imdb": "tt9243946"
+    },
+    "uuid": "552a9d30-cbf8-4a84-93b8-e7f10622fb2e",
+    "created_at": "2019-09-19T18:22:45Z",
+    "title": "El Camino: A Breaking Bad Movie",
+    "year": 2019,
+    "watched_at": "2019-10-15T19:20:43Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 708,
+      "imdb": "tt0120623"
+    },
+    "uuid": "5491e4d2-3975-4dd6-a468-82186c243a47",
+    "created_at": "2025-10-15T02:15:45Z",
+    "title": "A Bug's Life",
+    "year": 1999,
+    "watched_at": "2025-10-15T02:15:46Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 11488,
+      "imdb": "tt0495241"
+    },
+    "uuid": "53f5732a-1c8f-4f24-98bf-1e9a52e32f7c",
+    "created_at": "2025-10-15T02:29:53Z",
+    "title": "Saw",
+    "year": 2002,
+    "watched_at": "2025-10-15T02:29:53Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 176173,
+      "imdb": "tt14544192"
+    },
+    "uuid": "524e8b8c-2050-49da-8201-e3f43a2ab986",
+    "created_at": "2021-06-06T18:28:38Z",
+    "title": "Bo Burnham: Inside",
+    "year": 2021,
+    "watched_at": "2021-06-06T18:29:00Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 466,
+      "imdb": "tt0080684"
+    },
+    "uuid": "5170f78f-b0df-487e-9402-e2ce9dce04ca",
+    "created_at": "2025-10-15T02:14:30Z",
+    "title": "The Empire Strikes Back",
+    "year": 2021,
+    "watched_at": "2025-10-15T02:21:00Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 288,
+      "imdb": "tt3110958"
+    },
+    "uuid": "50c4ba03-8cd6-4748-8c46-5b7a28c1e66f",
+    "created_at": "2025-10-15T02:12:14Z",
+    "title": "Now You See Me 2",
+    "year": 2016,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 11669,
+      "imdb": "tt5192124"
+    },
+    "uuid": "5045531e-6dbf-4030-979e-d0ccdf266ae0",
+    "created_at": "2021-06-06T18:28:36Z",
+    "title": "Bo Burnham: Make Happy",
+    "year": 2016,
+    "watched_at": "2021-07-23T04:49:55Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 331,
+      "imdb": "tt0198781"
+    },
+    "uuid": "50321201-f5ab-4896-96c3-a36cc5ba1b47",
+    "created_at": "2025-10-15T02:11:09Z",
+    "title": "Monsters, Inc.",
+    "year": 2002,
+    "watched_at": "2025-10-15T02:11:11Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 402,
+      "imdb": "tt0298148"
+    },
+    "uuid": "4f0137c0-0c6b-41a5-a0ad-5309fdf617c1",
+    "created_at": "2025-10-15T02:09:07Z",
+    "title": "Shrek 2",
+    "year": 2004,
+    "watched_at": "2025-10-15T02:09:08Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 2298,
+      "imdb": "tt0104652"
+    },
+    "uuid": "4da8eb61-4aa4-496d-948f-577c925d1c97",
+    "created_at": "2025-10-15T02:33:02Z",
+    "title": "Porco Rosso",
+    "year": 2010,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 360920,
+      "imdb": "tt21103218"
+    },
+    "uuid": "4b0dfb2a-8bcc-4f2b-a1b1-3fa84ac76f4f",
+    "created_at": "2025-10-14T22:47:33Z",
+    "title": "The Lost Bus",
+    "year": 2025,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 377,
+      "imdb": "tt0110357"
+    },
+    "uuid": "4ae4c259-b063-4330-a688-0eb3fc619855",
+    "created_at": "2019-09-19T18:11:20Z",
+    "title": "The Lion King",
+    "year": 1994,
+    "watched_at": "2019-09-19T18:11:21Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 138116,
+      "imdb": "tt12593682"
+    },
+    "uuid": "4aabf649-673d-4453-a6bb-73ad212e8037",
+    "created_at": "2022-10-01T04:44:00Z",
+    "title": "Bullet Train",
+    "year": 2022,
+    "watched_at": "2022-10-29T04:28:51Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 864,
+      "imdb": "tt0275847"
+    },
+    "uuid": "4aa15a93-36b7-4782-bd09-4e5fd71716d1",
+    "created_at": "2025-10-15T02:10:56Z",
+    "title": "Lilo & Stitch",
+    "year": 2002,
+    "watched_at": "2025-10-15T02:10:57Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 155,
+      "imdb": "tt2911666"
+    },
+    "uuid": "48bf77c3-9ecb-4c12-acaf-7d1830b116a6",
+    "created_at": "2019-09-19T18:21:14Z",
+    "title": "John Wick",
+    "year": 2014,
+    "watched_at": "2025-10-15T02:05:24Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 341,
+      "imdb": "tt5726616"
+    },
+    "uuid": "488b1c2a-9ace-42e7-a987-6c43d20d6af1",
+    "created_at": "2025-10-15T02:16:25Z",
+    "title": "Call Me by Your Name",
+    "year": 2018,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 728,
+      "imdb": "tt0097165"
+    },
+    "uuid": "484ed7c2-b6cd-48e8-a65b-1fb8d8ad8792",
+    "created_at": "2019-09-19T18:12:08Z",
+    "title": "Dead Poets Society",
+    "year": 1989,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 59,
+      "imdb": "tt2395427"
+    },
+    "uuid": "480032ef-e2f2-4d4a-804b-edb08e08ff79",
+    "created_at": "2025-10-15T02:08:55Z",
+    "title": "Avengers: Age of Ultron",
+    "year": 2015,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 268634,
+      "imdb": "tt15383596"
+    },
+    "uuid": "47b07e56-4b87-4757-b7ad-f268e283e1d8",
+    "created_at": "2021-11-07T23:30:00Z",
+    "title": "Savage x Fenty Show Vol. 3",
+    "year": 2021,
+    "watched_at": "2021-12-05T17:26:00Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 131281,
+      "imdb": "tt6723592"
+    },
+    "uuid": "4790b6de-47d3-4a56-bdd6-2ca2ec610386",
+    "created_at": "2025-10-15T02:12:57Z",
+    "title": "Tenet",
+    "year": 2020,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 1628,
+      "imdb": "tt0206634"
+    },
+    "uuid": "464fd48f-2e73-41e2-833b-00a68799af0a",
+    "created_at": "2025-10-15T02:44:53Z",
+    "title": "Children of Men",
+    "year": 2006,
+    "watched_at": "2025-10-15T02:44:53Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 4235,
+      "imdb": "tt0112950"
+    },
+    "uuid": "4622bc91-a078-42f3-9fc5-7bb045b669b7",
+    "created_at": "2026-04-06T01:56:59Z",
+    "title": "Empire Records",
+    "year": 1995,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 700,
+      "imdb": "tt0816711"
+    },
+    "uuid": "44f6dc76-5643-4d94-83ae-5368d8f64c32",
+    "created_at": "2025-10-15T02:13:06Z",
+    "title": "World War Z",
+    "year": 2013,
+    "watched_at": "2025-10-15T02:13:07Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 1409,
+      "imdb": "tt0378194"
+    },
+    "uuid": "43defcf4-6842-490c-a9f6-817ed309b7a5",
+    "created_at": "2025-10-15T02:37:41Z",
+    "title": "Kill Bill: Vol. 2",
+    "year": 2004,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 141495,
+      "imdb": "tt11286314"
+    },
+    "uuid": "43a49c9f-9bc5-4e18-98b5-a93b8dca2d3f",
+    "created_at": "2021-12-29T20:31:20Z",
+    "title": "Don't Look Up",
+    "year": 2021,
+    "watched_at": "2021-12-29T20:38:04Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 2,
+      "imdb": "tt1727824"
+    },
+    "uuid": "4273cc26-528e-463e-814e-534e3e50eceb",
+    "created_at": "2025-10-15T02:16:20Z",
+    "title": "Bohemian Rhapsody",
+    "year": 2018,
+    "watched_at": "2026-02-15T00:14:35Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 133393,
+      "imdb": "tt7888964"
+    },
+    "uuid": "4144a76e-38a3-4554-8249-46178d60713a",
+    "created_at": "2025-10-15T02:42:10Z",
+    "title": "Nobody",
+    "year": 2021,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 11716,
+      "imdb": "tt6791350"
+    },
+    "uuid": "40b1a8ca-b35c-451f-9dfd-2c4186bae401",
+    "created_at": "2025-10-15T02:12:32Z",
+    "title": "Guardians of the Galaxy Vol. 3",
+    "year": 2023,
+    "watched_at": "2025-10-15T02:12:33Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 302,
+      "imdb": "tt0482571"
+    },
+    "uuid": "3fdb5a88-bd37-4da3-b775-d868292fbb0d",
+    "created_at": "2025-10-15T02:17:43Z",
+    "title": "The Prestige",
+    "year": 2007,
+    "watched_at": "2025-10-15T02:17:44Z",
+    "is_watched": true,
+    "is_favorite": true,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 1274,
+      "imdb": "tt0195714"
+    },
+    "uuid": "3fd9af83-4e96-4111-be74-7a87ba81bb25",
+    "created_at": "2025-10-15T02:43:46Z",
+    "title": "Final Destination",
+    "year": 2000,
+    "watched_at": "2025-10-15T02:43:50Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 344262,
+      "imdb": "tt14205554"
+    },
+    "uuid": "3f22d7fd-99bf-46bc-8ea8-13ae9f673594",
+    "created_at": "2025-10-15T02:06:39Z",
+    "title": "KPop Demon Hunters",
+    "year": 2025,
+    "watched_at": "2025-10-19T00:15:58Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 436,
+      "imdb": "tt0175142"
+    },
+    "uuid": "3e052059-2f1d-4982-a5c2-56292cae837e",
+    "created_at": "2025-10-15T02:06:36Z",
+    "title": "Scary Movie",
+    "year": 2000,
+    "watched_at": "2025-10-15T02:06:36Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 158,
+      "imdb": "tt2975590"
+    },
+    "uuid": "3d914e7d-1718-45c3-ad42-689573bc0d38",
+    "created_at": "2025-10-15T02:10:56Z",
+    "title": "Batman v Superman: Dawn of Justice",
+    "year": 2016,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 1096,
+      "imdb": "tt0493464"
+    },
+    "uuid": "3d5fe4e7-55bb-41a1-bd05-73684afe2f42",
+    "created_at": "2025-10-15T02:44:35Z",
+    "title": "Wanted",
+    "year": 2008,
+    "watched_at": "2025-10-15T02:44:35Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 1117,
+      "imdb": "tt0286716"
+    },
+    "uuid": "3a8f936a-13f2-4186-8776-20046c8f6129",
+    "created_at": "2025-10-15T02:38:26Z",
+    "title": "Hulk",
+    "year": 2003,
+    "watched_at": "2025-10-15T02:38:27Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 319,
+      "imdb": "tt1637688"
+    },
+    "uuid": "3a51512d-d7dd-4e5b-8a7d-3ead6860d4af",
+    "created_at": "2025-10-15T02:36:02Z",
+    "title": "In Time",
+    "year": 2011,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 107,
+      "imdb": "tt0120737"
+    },
+    "uuid": "398a37af-09b6-4abb-8901-6279ece8e66e",
+    "created_at": "2025-10-15T02:10:37Z",
+    "title": "The Lord of the Rings: The Fellowship of the Ring",
+    "year": 2001,
+    "watched_at": "2025-10-15T02:10:38Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 562,
+      "imdb": "tt0317219"
+    },
+    "uuid": "39015588-a5e4-4258-a1d7-4ec55664ff42",
+    "created_at": "2025-10-15T02:11:04Z",
+    "title": "Cars",
+    "year": 2006,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 586,
+      "imdb": "tt0413300"
+    },
+    "uuid": "37a25045-d72e-4c7f-9400-19dcf8eb8b6c",
+    "created_at": "2025-10-15T02:10:02Z",
+    "title": "Spider-Man 3",
+    "year": 2007,
+    "watched_at": "2025-10-15T02:10:02Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 355643,
+      "imdb": "tt17526714"
+    },
+    "uuid": "368ab60c-7c64-4d99-86a0-d82ea1a99546",
+    "created_at": "2025-10-14T22:47:20Z",
+    "title": "The Substance",
+    "year": 2024,
+    "watched_at": "2025-10-14T22:47:21Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 256,
+      "imdb": "tt0266543"
+    },
+    "uuid": "35d392d8-8616-4be4-a2cd-4122781a4090",
+    "created_at": "2019-09-19T18:21:33Z",
+    "title": "Finding Nemo",
+    "year": 2003,
+    "watched_at": "2019-09-19T18:21:34Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 791,
+      "imdb": "tt0119698"
+    },
+    "uuid": "3597cc7e-ebad-429f-8152-26849d2a0feb",
+    "created_at": "2025-10-15T02:33:07Z",
+    "title": "Princess Mononoke",
+    "year": 1998,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 965,
+      "imdb": "tt1843866"
+    },
+    "uuid": "3577ca1c-ee06-4e71-b380-5b98697c50cb",
+    "created_at": "2019-09-19T18:12:03Z",
+    "title": "Captain America: The Winter Soldier",
+    "year": 2014,
+    "watched_at": "2019-09-19T18:12:04Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 1138,
+      "imdb": "tt5519340"
+    },
+    "uuid": "33d9212b-57b9-45ce-94e1-3796fa88113a",
+    "created_at": "2025-10-15T02:42:21Z",
+    "title": "Bright",
+    "year": 2017,
+    "watched_at": "2025-10-15T02:42:21Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 2246,
+      "imdb": "tt0381707"
+    },
+    "uuid": "33cf67a7-6d4e-44c8-8424-0e90c73137d0",
+    "created_at": "2025-10-15T02:12:03Z",
+    "title": "White Chicks",
+    "year": 2004,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 516,
+      "imdb": "tt0910970"
+    },
+    "uuid": "33be00a7-655d-4e9f-9b35-393873a7001b",
+    "created_at": "2019-09-19T18:18:12Z",
+    "title": "WALL·E",
+    "year": 2008,
+    "watched_at": "2019-09-19T18:18:12Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 77,
+      "imdb": "tt2948356"
+    },
+    "uuid": "33a5696a-ccd0-4e8d-b8c7-5733f6a182b4",
+    "created_at": "2025-10-15T02:15:21Z",
+    "title": "Zootopia",
+    "year": 2016,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 80,
+      "imdb": "tt3183660"
+    },
+    "uuid": "3399b307-eb8c-4f55-a47b-2c87c429542e",
+    "created_at": "2025-10-15T02:11:31Z",
+    "title": "Fantastic Beasts and Where to Find Them",
+    "year": 2016,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 106,
+      "imdb": "tt6644200"
+    },
+    "uuid": "32e7f2a3-0012-4b09-b250-36ac5e3e5595",
+    "created_at": "2025-10-15T02:12:37Z",
+    "title": "A Quiet Place",
+    "year": 2018,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 451,
+      "imdb": "tt0120616"
+    },
+    "uuid": "30f3a523-d7a2-4999-8c54-893b2cf11937",
+    "created_at": "2025-10-15T02:37:12Z",
+    "title": "The Mummy",
+    "year": 1999,
+    "watched_at": "2025-10-15T02:37:13Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 115,
+      "imdb": "tt1431045"
+    },
+    "uuid": "3067f4f8-c34d-4a10-a869-6c08557e869c",
+    "created_at": "2019-08-21T19:49:30Z",
+    "title": "Deadpool",
+    "year": 2016,
+    "watched_at": "2019-08-21T19:49:30Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 807,
+      "imdb": "tt0416449"
+    },
+    "uuid": "2f68b166-032a-4520-8413-2cddd87812f5",
+    "created_at": "2019-09-19T18:16:53Z",
+    "title": "300",
+    "year": 2007,
+    "watched_at": "2019-09-19T18:16:55Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 745,
+      "imdb": "tt1981677"
+    },
+    "uuid": "2d9d2b3e-25b6-4da0-893b-94e6330fbc1e",
+    "created_at": "2025-10-15T02:13:27Z",
+    "title": "Pitch Perfect",
+    "year": 2013,
+    "watched_at": "2025-10-15T02:13:27Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 684,
+      "imdb": "tt0170016"
+    },
+    "uuid": "2d4ab44f-b844-4feb-a20a-634b6d586a02",
+    "created_at": "2025-10-15T02:11:40Z",
+    "title": "How the Grinch Stole Christmas",
+    "year": 2000,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 1182,
+      "imdb": "tt0144084"
+    },
+    "uuid": "2d34449a-15c6-4f88-909c-f0b0f4399d03",
+    "created_at": "2025-10-15T02:17:18Z",
+    "title": "American Psycho",
+    "year": 2000,
+    "watched_at": "2025-10-15T02:17:19Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 142,
+      "imdb": "tt1201607"
+    },
+    "uuid": "2c41a188-b550-44be-bb6b-c0d1c9604744",
+    "created_at": "2019-09-19T18:13:22Z",
+    "title": "Harry Potter and the Deathly Hallows: Part 2",
+    "year": 2011,
+    "watched_at": "2019-09-19T18:13:23Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 1134,
+      "imdb": "tt1022603"
+    },
+    "uuid": "2b15fbb0-1f38-466b-83e6-1b4b4c12a673",
+    "created_at": "2025-10-15T02:17:10Z",
+    "title": "(500) Days of Summer",
+    "year": 2009,
+    "watched_at": "2025-10-15T02:17:11Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 689,
+      "imdb": "tt0414387"
+    },
+    "uuid": "2a266221-5fd8-469d-9bd9-e980f4028abc",
+    "created_at": "2025-10-15T02:12:08Z",
+    "title": "Pride & Prejudice",
+    "year": 2005,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 362,
+      "imdb": "tt0441773"
+    },
+    "uuid": "29d4a9a1-6d12-4428-aae7-857194f69951",
+    "created_at": "2025-10-15T02:11:41Z",
+    "title": "Kung Fu Panda",
+    "year": 2008,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 1375,
+      "imdb": "tt0120812"
+    },
+    "uuid": "28c0a958-0ccb-4bc2-b034-91303d867d1e",
+    "created_at": "2025-10-15T02:41:32Z",
+    "title": "Rush Hour",
+    "year": 1998,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 1258,
+      "imdb": "tt1411697"
+    },
+    "uuid": "277b281e-ffff-4648-bbc0-2aea4a64290a",
+    "created_at": "2025-10-15T02:37:00Z",
+    "title": "The Hangover Part II",
+    "year": 2011,
+    "watched_at": "2025-10-15T02:37:00Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 358417,
+      "imdb": "tt32916440"
+    },
+    "uuid": "245c0945-742d-4a2a-8c6a-136985b2d3ec",
+    "created_at": "2026-01-12T00:11:43Z",
+    "title": "Marty Supreme",
+    "year": 2026,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 905,
+      "imdb": "tt0092099"
+    },
+    "uuid": "23a876c6-b148-4470-ac48-db6b16a06f7a",
+    "created_at": "2025-10-15T02:17:15Z",
+    "title": "Top Gun",
+    "year": 1986,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 411,
+      "imdb": "tt1453405"
+    },
+    "uuid": "225db875-0f01-4d6b-ae26-d6fe5b2d41d3",
+    "created_at": "2025-10-15T02:15:38Z",
+    "title": "Monsters University",
+    "year": 2013,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 440,
+      "imdb": "tt4649466"
+    },
+    "uuid": "1fcd26e2-130f-4cd5-914a-201f2074e9e6",
+    "created_at": "2025-10-15T02:19:02Z",
+    "title": "Kingsman: The Golden Circle",
+    "year": 2017,
+    "watched_at": "2025-10-15T02:19:02Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 751,
+      "imdb": "tt0338013"
+    },
+    "uuid": "1f117ad8-96e5-4ba1-bfff-87725beba767",
+    "created_at": "2025-10-15T02:17:11Z",
+    "title": "Eternal Sunshine of the Spotless Mind",
+    "year": 2004,
+    "watched_at": "2025-10-15T02:17:12Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 64,
+      "imdb": "tt0325980"
+    },
+    "uuid": "1dea4512-dc40-478f-967e-4268b9cd150e",
+    "created_at": "2019-09-19T18:22:14Z",
+    "title": "Pirates of the Caribbean: The Curse of the Black Pearl",
+    "year": 2003,
+    "watched_at": "2019-09-19T18:22:14Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 389,
+      "imdb": "tt0993846"
+    },
+    "uuid": "1cc095b8-64b8-4709-9122-512d5e65ecb6",
+    "created_at": "2019-09-19T18:11:10Z",
+    "title": "The Wolf of Wall Street",
+    "year": 2014,
+    "watched_at": "2019-09-19T18:11:11Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 20220,
+      "imdb": "tt3281548"
+    },
+    "uuid": "1c7e689e-a973-4661-9c67-4b1752443bb6",
+    "created_at": "2025-10-15T02:12:21Z",
+    "title": "Little Women",
+    "year": 2019,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 113,
+      "imdb": "tt1375666"
+    },
+    "uuid": "1be8d227-5d39-4561-8dfa-7520b8c51d0f",
+    "created_at": "2019-09-19T18:08:53Z",
+    "title": "Inception",
+    "year": 2010,
+    "watched_at": "2019-09-19T18:08:54Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 1635,
+      "imdb": "tt0432348"
+    },
+    "uuid": "1a1298bf-498a-4d69-b425-97335b9bfc79",
+    "created_at": "2025-10-15T02:29:39Z",
+    "title": "Saw II",
+    "year": 2005,
+    "watched_at": "2025-10-15T02:29:42Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 108,
+      "imdb": "tt0371746"
+    },
+    "uuid": "19715abe-817e-424f-8caa-2d6f13165f2d",
+    "created_at": "2019-09-19T18:11:17Z",
+    "title": "Iron Man",
+    "year": 2008,
+    "watched_at": "2019-09-19T18:11:18Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 32426,
+      "imdb": "tt9419884"
+    },
+    "uuid": "1854e2b9-2c28-4999-aedc-4cb212c700f7",
+    "created_at": "2022-05-10T22:22:09Z",
+    "title": "Doctor Strange in the Multiverse of Madness",
+    "year": 2022,
+    "watched_at": "2022-05-10T22:27:21Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 353597,
+      "imdb": "tt22408160"
+    },
+    "uuid": "18287963-d49c-4f0d-a759-8fad9bcda7c9",
+    "created_at": "2026-01-12T00:12:30Z",
+    "title": "Kinds of Kindness",
+    "year": 2024,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 1659,
+      "imdb": "tt0120804"
+    },
+    "uuid": "1736d73f-55fb-4ee5-ac6a-298c8a32aef9",
+    "created_at": "2025-10-15T02:39:33Z",
+    "title": "Resident Evil",
+    "year": 2002,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 584,
+      "imdb": "tt0800080"
+    },
+    "uuid": "161087bb-37d6-49fe-9bf2-069e12375342",
+    "created_at": "2025-10-15T02:34:02Z",
+    "title": "The Incredible Hulk",
+    "year": 2008,
+    "watched_at": "2025-10-15T02:34:02Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 118299,
+      "imdb": "tt5727208"
+    },
+    "uuid": "15948e35-77c1-47f5-be7c-09688d4c320b",
+    "created_at": "2020-03-28T06:24:51Z",
+    "title": "Uncut Gems",
+    "year": 2020,
+    "watched_at": "2020-03-28T06:24:51Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 534,
+      "imdb": "tt0382932"
+    },
+    "uuid": "1533de7a-b620-4ce2-a72e-5f15ef96478d",
+    "created_at": "2025-10-15T02:08:27Z",
+    "title": "Ratatouille",
+    "year": 2007,
+    "watched_at": "2025-10-15T02:08:28Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 10792,
+      "imdb": "tt1979376"
+    },
+    "uuid": "15017f29-d16f-4141-9d04-04117b02c791",
+    "created_at": "2025-10-15T02:15:17Z",
+    "title": "Toy Story 4",
+    "year": 2019,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 8794,
+      "imdb": "tt8772262"
+    },
+    "uuid": "14f4c921-7cef-430c-b252-482fa1a09a87",
+    "created_at": "2025-10-15T02:07:30Z",
+    "title": "Midsommar",
+    "year": 2019,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 66,
+      "imdb": "tt0241527"
+    },
+    "uuid": "14f33354-bc8d-498c-88c7-942e6d0bddee",
+    "created_at": "2019-09-19T18:10:30Z",
+    "title": "Harry Potter and the Philosopher's Stone",
+    "year": 2001,
+    "watched_at": "2019-09-19T18:10:31Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 1250,
+      "imdb": "tt0092890"
+    },
+    "uuid": "1310f817-82c4-46e1-8ba7-bf6d07164e81",
+    "created_at": "2025-10-15T02:11:55Z",
+    "title": "Dirty Dancing",
+    "year": 1987,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 289,
+      "imdb": "tt1853728"
+    },
+    "uuid": "130aeea6-cee9-4ad5-bf25-f3ab8db8a4e4",
+    "created_at": "2019-09-19T18:13:15Z",
+    "title": "Django Unchained",
+    "year": 2013,
+    "watched_at": "2019-09-19T18:13:16Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 543,
+      "imdb": "tt2802144"
+    },
+    "uuid": "124adee5-7ef6-4cf5-b5ef-108bcba3cc86",
+    "created_at": "2019-09-19T18:17:53Z",
+    "title": "Kingsman: The Secret Service",
+    "year": 2015,
+    "watched_at": "2019-09-19T18:17:54Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 31,
+      "imdb": "tt0848228"
+    },
+    "uuid": "1242f357-989f-47ed-8a3d-bb1c8b6aaf33",
+    "created_at": "2019-09-19T18:10:58Z",
+    "title": "The Avengers",
+    "year": 2012,
+    "watched_at": "2019-09-19T18:10:59Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 482,
+      "imdb": "tt0332280"
+    },
+    "uuid": "11c2b691-985e-42f6-a025-2fc0c78d8a79",
+    "created_at": "2019-09-19T18:09:10Z",
+    "title": "The Notebook",
+    "year": 2004,
+    "watched_at": "2019-09-19T18:09:11Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 33,
+      "imdb": "tt4633694"
+    },
+    "uuid": "11bf414d-8d46-4ac0-81ff-06fb65451823",
+    "created_at": "2019-09-19T18:07:28Z",
+    "title": "Spider-Man: Into the Spider-Verse",
+    "year": 2018,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 566,
+      "imdb": "tt0099487"
+    },
+    "uuid": "11b1b419-92c5-4064-af45-4f45b7cd09f5",
+    "created_at": "2025-10-15T02:11:08Z",
+    "title": "Edward Scissorhands",
+    "year": 1991,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 132884,
+      "imdb": "tt1464335"
+    },
+    "uuid": "1199bdaf-f24c-4c49-aee2-b0454e1fdf42",
+    "created_at": "2025-10-15T02:12:44Z",
+    "title": "Uncharted",
+    "year": 2022,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 10,
+      "imdb": "tt4154664"
+    },
+    "uuid": "11992369-0507-45bb-8d41-2ad22e2604b7",
+    "created_at": "2019-08-21T19:49:32Z",
+    "title": "Captain Marvel",
+    "year": 2019,
+    "watched_at": "2019-08-21T19:49:32Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 131590,
+      "imdb": "tt10838180"
+    },
+    "uuid": "1186a4ed-0cca-4d7a-9ede-f0beef202edb",
+    "created_at": "2021-12-29T20:37:07Z",
+    "title": "The Matrix Resurrections",
+    "year": 2021,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 31110,
+      "imdb": "tt9114286"
+    },
+    "uuid": "113a6682-77e5-43f5-b451-cc39db1f7d2b",
+    "created_at": "2022-11-12T17:10:09Z",
+    "title": "Black Panther: Wakanda Forever",
+    "year": 2022,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 609,
+      "imdb": "tt6857112"
+    },
+    "uuid": "10132c36-531f-4eac-92c0-f8bd56b2c0e4",
+    "created_at": "2019-09-19T18:18:17Z",
+    "title": "Us",
+    "year": 2019,
+    "watched_at": "2019-09-19T18:18:18Z",
+    "is_watched": true,
+    "is_favorite": true,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 362904,
+      "imdb": "tt27714581"
+    },
+    "uuid": "0fe23199-b27d-4af2-9ce4-b9996e680d39",
+    "created_at": "2026-01-12T00:11:38Z",
+    "title": "Sentimental Value",
+    "year": 2026,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 1219,
+      "imdb": "tt2582846"
+    },
+    "uuid": "0fd41136-916b-4944-9c12-d1a1c2b62bfa",
+    "created_at": "2025-10-15T02:09:04Z",
+    "title": "The Fault in Our Stars",
+    "year": 2014,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 42625,
+      "imdb": "tt2584384"
+    },
+    "uuid": "0f5723b2-f687-4fa2-89bd-c27d9f895c0b",
+    "created_at": "2025-10-15T02:17:03Z",
+    "title": "Jojo Rabbit",
+    "year": 2020,
+    "watched_at": "2025-10-15T02:17:04Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 947,
+      "imdb": "tt0167404"
+    },
+    "uuid": "0d4a69f8-052a-438e-a02b-e4c855d87e26",
+    "created_at": "2019-09-19T18:21:45Z",
+    "title": "The Sixth Sense",
+    "year": 2000,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 181,
+      "imdb": "tt0417741"
+    },
+    "uuid": "0c7c7acc-d9c2-41b2-a855-42cf8c91a9e9",
+    "created_at": "2019-09-19T18:17:51Z",
+    "title": "Harry Potter and the Half-Blood Prince",
+    "year": 2009,
+    "watched_at": "2019-09-19T18:17:51Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 276,
+      "imdb": "tt0245429"
+    },
+    "uuid": "0c2975f5-e12c-4752-b0c8-aa46cf7c1397",
+    "created_at": "2019-09-19T18:09:49Z",
+    "title": "Spirited Away",
+    "year": 2003,
+    "watched_at": "2019-09-19T18:09:50Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 935,
+      "imdb": "tt0119282"
+    },
+    "uuid": "0be8b8f5-1ded-4a66-ad5f-9a102bb52ecc",
+    "created_at": "2025-10-15T02:11:53Z",
+    "title": "Hercules",
+    "year": 1997,
+    "watched_at": "2025-10-15T02:11:53Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 357083,
+      "imdb": "tt30253473"
+    },
+    "uuid": "0b056a34-716a-44f8-9615-4b9eccbf1bac",
+    "created_at": "2025-10-14T22:47:23Z",
+    "title": "Materialists",
+    "year": 2025,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 658,
+      "imdb": "tt0246578"
+    },
+    "uuid": "0afd09da-e8c3-479c-afd6-0f24813726e4",
+    "created_at": "2019-09-19T18:21:23Z",
+    "title": "Donnie Darko",
+    "year": 2001,
+    "watched_at": "2019-09-19T18:21:24Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 564,
+      "imdb": "tt0367594"
+    },
+    "uuid": "0af2fefc-53d8-4ce3-abf8-4783a91d0ef5",
+    "created_at": "2019-09-19T18:11:59Z",
+    "title": "Charlie and the Chocolate Factory",
+    "year": 2005,
+    "watched_at": "2019-09-19T18:11:59Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 148,
+      "imdb": "tt4154796"
+    },
+    "uuid": "08c1f0a2-581f-476c-bbd8-643a7426635f",
+    "created_at": "2019-09-19T18:07:01Z",
+    "title": "Avengers: Endgame",
+    "year": 2019,
+    "watched_at": "2019-09-19T18:07:01Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 378,
+      "imdb": "tt0120363"
+    },
+    "uuid": "0796722a-aa1b-4cb1-90e7-cbcf579473a8",
+    "created_at": "2025-10-15T02:09:54Z",
+    "title": "Toy Story 2",
+    "year": 2000,
+    "watched_at": "2025-10-15T02:09:54Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 579,
+      "imdb": "tt0081505"
+    },
+    "uuid": "073a4a0b-a70f-4550-90b3-f25f746c7ad6",
+    "created_at": "2025-10-15T02:13:21Z",
+    "title": "The Shining",
+    "year": 1980,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 39824,
+      "imdb": "tt1013752"
+    },
+    "uuid": "05c91651-7a02-452f-b328-3a3fc9e28de8",
+    "created_at": "2025-10-15T02:12:49Z",
+    "title": "Fast & Furious",
+    "year": 2009,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 131141,
+      "imdb": "tt10648342"
+    },
+    "uuid": "05807f03-e989-47e3-8494-7964df0a7f12",
+    "created_at": "2025-10-15T02:33:59Z",
+    "title": "Thor: Love and Thunder",
+    "year": 2022,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 231,
+      "imdb": "tt0120338"
+    },
+    "uuid": "050ea6f8-fb27-46d3-b78b-4da4b6b76783",
+    "created_at": "2019-08-21T19:49:34Z",
+    "title": "Titanic",
+    "year": 1998,
+    "watched_at": "2019-08-21T19:49:34Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 74,
+      "imdb": "tt0167260"
+    },
+    "uuid": "041dd5fb-baa2-4a7d-a017-d004b605f700",
+    "created_at": "2025-10-15T02:10:42Z",
+    "title": "The Lord of the Rings: The Return of the King",
+    "year": 2003,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 1290,
+      "imdb": "tt1045658"
+    },
+    "uuid": "03fadba8-2f36-4b7f-89a5-9dcfa83c8c2a",
+    "created_at": "2025-10-15T02:17:51Z",
+    "title": "Silver Linings Playbook",
+    "year": 2013,
+    "watched_at": "2025-10-15T02:17:52Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 280,
+      "imdb": "tt0120912"
+    },
+    "uuid": "03a14169-0625-456c-a2ae-bbd063bc1baa",
+    "created_at": "2025-10-15T02:19:33Z",
+    "title": "Men in Black II",
+    "year": 2002,
+    "watched_at": "2025-10-15T02:19:34Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 164,
+      "imdb": "tt1951265"
+    },
+    "uuid": "0396d2d6-5f2b-4fee-9fb3-135792ef09c6",
+    "created_at": "2025-10-15T02:10:19Z",
+    "title": "The Hunger Games: Mockingjay - Part 1",
+    "year": 2014,
+    "watched_at": "2025-10-15T02:10:20Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 355641,
+      "imdb": "tt28607951"
+    },
+    "uuid": "03938bb2-029e-4edb-bec0-2ae0266a2376",
+    "created_at": "2026-05-07T02:20:22Z",
+    "title": "Anora",
+    "year": 2024,
+    "watched_at": "2026-05-09T19:29:33Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 2240,
+      "imdb": "tt1285016"
+    },
+    "uuid": "038fc68d-4034-4ae2-b427-5ee9535d52b8",
+    "created_at": "2025-10-15T02:17:06Z",
+    "title": "The Social Network",
+    "year": 2010,
+    "watched_at": "2025-10-15T02:17:06Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 136578,
+      "imdb": "tt6718170"
+    },
+    "uuid": "03152034-a8ec-4d40-a18c-9dd1cecec6fa",
+    "created_at": "2024-09-01T23:17:34Z",
+    "title": "The Super Mario Bros. Movie",
+    "year": 2023,
+    "watched_at": "2024-09-01T23:51:09Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 223,
+      "imdb": "tt0108052"
+    },
+    "uuid": "026f4082-af75-46d9-9b2a-b44bbab71cbf",
+    "created_at": "2025-10-15T02:19:59Z",
+    "title": "Schindler's List",
+    "year": 1994,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 16612,
+      "imdb": "tt1517268"
+    },
+    "uuid": "0247115f-7654-4e6d-a108-23fd55bf6232",
+    "created_at": "2023-07-22T08:03:07Z",
+    "title": "Barbie",
+    "year": 2023,
+    "watched_at": "2023-11-20T21:07:48Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 15778,
+      "imdb": "tt1877830"
+    },
+    "uuid": "01d4581e-5764-4597-aad9-46fadc47ae62",
+    "created_at": "2022-04-21T23:06:19Z",
+    "title": "The Batman",
+    "year": 2022,
+    "watched_at": "2022-04-21T23:06:26Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 145454,
+      "imdb": "tt2953050"
+    },
+    "uuid": "018caed3-b0f6-4342-a4e4-500a28fe3fad",
+    "created_at": "2022-07-24T19:52:57Z",
+    "title": "Encanto",
+    "year": 2021,
+    "watched_at": "2022-07-24T19:52:57Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 1413,
+      "imdb": "tt0325710"
+    },
+    "uuid": "00dc8897-edf5-43bb-a51a-ee7fbbcb4c6e",
+    "created_at": "2025-10-15T02:44:09Z",
+    "title": "The Last Samurai",
+    "year": 2004,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 199390,
+      "imdb": "tt14880612"
+    },
+    "uuid": "f5bab052-742e-4ca2-b617-a5a9e95c4aca",
+    "created_at": "2022-10-29T05:59:41Z",
+    "title": "BLACKPINK: THE MOVIE",
+    "year": 2021,
+    "watched_at": "2022-10-29T05:59:41Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  }
+]
